@@ -11,6 +11,14 @@
 
 ## Bölüme göre
 
+### Trend Short t2026-11-28-1 — altic-dev/FluidVoice · [video](https://www.youtube.com/shorts/0gnJfITFvYk) · [kurulum](repolar/altic-dev--fluidvoice.md)
+
+*Wispr Flow'a boşuna para ödeme: FluidVoice*
+
+| # | Repo | Belge | Özet |
+|---|---|---|---|
+| 1 | [altic-dev/FluidVoice](https://github.com/altic-dev/FluidVoice) | [kurulum](repolar/altic-dev--fluidvoice.md) | Mac'te konuştuğunu kullandığın uygulamalara yazan, ses tanımayı cihazda çalıştıran ücretsiz ve açık kaynak dikte uygulaması. |
+
 ### 2026-W48-3 — 25–27 Kasım 2026 (Cuma bölümü) · [video](https://www.youtube.com/watch?v=AYiNLSGngiY) · [bölüm sayfası](bolumler/2026-W48-3.md)
 
 *GitHub'dan İlginç ve İşe Yarar 10 Repo \| 25–27 Kasım 2026*
@@ -329,7 +337,7 @@
 | [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) | [kurulum](repolar/ag-ui-protocol--ag-ui.md) | AI agent'ları kullanıcıya dönük uygulamalara tek bir olay akışıyla bağlayan açık protokol ve SDK'ları. | [2026-W47 bölümü](bolumler/2026-W47.md) |
 | [agentes-chat/agentes-chat](https://github.com/agentes-chat/agentes-chat) | [kurulum](repolar/agentes-chat--agentes-chat.md) | Ekibin ve AI agent'ların aynı kanallarda ve DM'lerde çalıştığı, kendi sunucunda barındırılan açık kaynak ekip sohbeti. | trend Short t2026-11-16-1 · [video](https://www.youtube.com/shorts/ZFgXeTUZuO0) |
 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | [kurulum](repolar/alibaba--open-code-review.md) | Git diff'lerini LLM agent'ıyla inceleyip satır satır kod incelemesi yorumu üreten, Alibaba'nın açık kaynak code review CLI aracı. | [2026-W46 bölümü](bolumler/2026-W46.md) |
-| [altic-dev/FluidVoice](https://github.com/altic-dev/FluidVoice) | [kurulum](repolar/altic-dev--fluidvoice.md) | Mac'te konuştuğunu kullandığın uygulamalara yazan, ses tanımayı cihazda çalıştıran ücretsiz ve açık kaynak dikte uygulaması. | trend Short t2026-11-28-1 · henüz yüklenmedi |
+| [altic-dev/FluidVoice](https://github.com/altic-dev/FluidVoice) | [kurulum](repolar/altic-dev--fluidvoice.md) | Mac'te konuştuğunu kullandığın uygulamalara yazan, ses tanımayı cihazda çalıştıran ücretsiz ve açık kaynak dikte uygulaması. | trend Short t2026-11-28-1 · [video](https://www.youtube.com/shorts/0gnJfITFvYk) |
 | [anomalyco/opencode](https://github.com/anomalyco/opencode) | [kurulum](repolar/anomalyco--opencode.md) | Terminalde, masaüstünde çalışan, plan ve build kipleri olan açık kaynak AI coding agent. | [2026-W48-3 bölümü](bolumler/2026-W48-3.md) |
 | [aws/aws-emulator](https://github.com/aws/aws-emulator) | [kurulum](repolar/aws--aws-emulator.md) | AWS API'lerini kendi bilgisayarında, sunucunda ya da CI'da taklit eden, AWS hesabı istemeden kodunu test etmeni sağlayan yerel emülatör. | trend Short t2026-11-18-1 · [video](https://www.youtube.com/shorts/1crcTbNLXuY) |
 | [backnotprop/plannotator](https://github.com/backnotprop/plannotator) | [kurulum](repolar/backnotprop--plannotator.md) | Coding agent'ların planlarını, dosyalarını ve kod değişikliklerini tarayıcıda işaretleyip yorumlarını tek tıkla agent'a geri gönderen yerel inceleme aracı. | [2026-W46 bölümü](bolumler/2026-W46.md) |
@@ -378,6 +386,7 @@
 | [microsoft/markitdown](https://github.com/microsoft/markitdown) | [kurulum](repolar/microsoft--markitdown.md) | PDF, Word, PowerPoint, Excel, görsel, ses ve daha birçok dosyayı LLM'lerin okuyacağı Markdown'a çeviren Python aracı. | [2026-W48-3 bölümü](bolumler/2026-W48-3.md) |
 | [milind-soni/OpenMausBot](https://github.com/milind-soni/OpenMausBot) | [kurulum](repolar/milind-soni--openmausbot.md) | Claude, Codex ve Grok CLI'larını sohbet uygulamasında bot kadrosuna çeviren, yerel çalışan açık kaynak Grok Bot alternatifi. | [2026-W45 bölümü](bolumler/2026-W45.md) |
 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | [kurulum](repolar/mvanhorn--last30days-skill.md) | Bir konuyu son 30 günde Reddit, X, YouTube, Hacker News, Polymarket ve web'de arayıp tek özet çıkaran agent skill'i. | [2026-W47 bölümü](bolumler/2026-W47.md) |
+| [nexu-io/opengame](https://github.com/nexu-io/opengame) | [kurulum](repolar/nexu-io--opengame.md) | Claude Code, Codex, Gemini CLI gibi coding agent'lara MCP ve skill üzerinden oyun yaptıran, 25 hazır oyun şablonu içeren açık kaynak oyun stüdyosu. | trend Short t2026-11-29-1 · henüz yüklenmedi |
 | [nginx/nginx](https://github.com/nginx/nginx) | [kurulum](repolar/nginx--nginx.md) | Web server, reverse proxy, load balancer, API gateway ve content cache olarak çalışan açık kaynak NGINX'in resmî kaynak kod reposu. | [2026-W48-2 bölümü](bolumler/2026-W48-2.md) |
 | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | [kurulum](repolar/nutlope--hallmark.md) | Claude Code, Codex, Cursor ve OpenCode için yapay zekâ işi gibi görünmeyen web sayfaları üreten, elli temalı tasarım skill'i. | [2026-W45 bölümü](bolumler/2026-W45.md) |
 | [NVIDIA/auto-ontology](https://github.com/NVIDIA/auto-ontology) | [kurulum](repolar/nvidia--auto-ontology.md) | NVIDIA'nın kurumsal metadata'dan ontoloji üretip agent'lara MCP, CLI ve API ile doğrulanmış text-to-SQL sunan Python çatısı. | [2026-W45 bölümü](bolumler/2026-W45.md) |
