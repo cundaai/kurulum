@@ -11,7 +11,23 @@
 
 ## Bölüme göre
 
-### 2026-W48 — 23–29 Kasım 2026 · yakında — 30 Kas 12:30 · [bölüm sayfası](bolumler/2026-W48.md)
+### Trend Short t2026-11-30-3 — malisper/pgrust · [video](https://www.youtube.com/shorts/tEYhwQNy_5A) · [kurulum](repolar/malisper--pgrust.md)
+
+*pgrust: Postgres verin üzerinde hızlı analiz, mevcut araçlarla*
+
+| # | Repo | Belge | Özet |
+|---|---|---|---|
+| 1 | [malisper/pgrust](https://github.com/malisper/pgrust) | [kurulum](repolar/malisper--pgrust.md) | Rust ile yeniden yazılmış, Postgres 18 ile wire ve SQL uyumlu, Postgres verisi üzerinde hızlı analiz için tasarlanmış veritabanı. |
+
+### Trend Short t2026-11-30-2 — sveltejs/svelte · [video](https://www.youtube.com/shorts/pIMa0-ZJhOU) · [kurulum](repolar/sveltejs--svelte.md)
+
+*svelte: Component'leri DOM'u doğrudan güncelleyen koda çevirir*
+
+| # | Repo | Belge | Özet |
+|---|---|---|---|
+| 1 | [sveltejs/svelte](https://github.com/sveltejs/svelte) | [kurulum](repolar/sveltejs--svelte.md) | Declarative component'leri DOM'u yalnızca gereken yerde güncelleyen JavaScript'e çeviren web arayüzü compiler'ı. |
+
+### 2026-W48 — 23–29 Kasım 2026 · [video](https://www.youtube.com/watch?v=qD5hwLwbUyM) · [bölüm sayfası](bolumler/2026-W48.md)
 
 *GitHub'dan İlginç ve İşe Yarar 10 Repo \| 23–29 Kasım 2026*
 
@@ -27,6 +43,14 @@
 | 8 | [crmne/zapfast](https://github.com/crmne/zapfast) | [kurulum](repolar/crmne--zapfast.md) | Rust ve egui ile yazılmış, tarayıcı motoru olmayan, Linux, macOS ve Windows için hafif ve hızlı resmî olmayan WhatsApp masaüstü uygulaması. |
 | 9 | [tobi/qmd](https://github.com/tobi/qmd) | [kurulum](repolar/tobi--qmd.md) | Markdown notlarını, toplantı dökümlerini ve belgeleri anahtar kelime, anlam ve LLM sıralamasıyla tamamen bilgisayarında arayan, agent'lar için MCP sunucusu da sunan CLI arama motoru. |
 | 10 | [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) | [kurulum](repolar/louislam--uptime-kuma.md) | Sitelerini, sunucularını ve servislerini kendi sunucunda izleyip kesintide Telegram, Slack, e-posta gibi 90'dan fazla kanaldan haber veren, durum sayfası da sunan izleme aracı. |
+
+### Trend Short t2026-11-30-1 — OpenTodoApp/OpenTodo · [video](https://www.youtube.com/shorts/OAxrgLQ0IUo) · [kurulum](repolar/opentodoapp--opentodo.md)
+
+*Todoist'e boşuna para ödeme: OpenTodo*
+
+| # | Repo | Belge | Özet |
+|---|---|---|---|
+| 1 | [OpenTodoApp/OpenTodo](https://github.com/OpenTodoApp/OpenTodo) | [kurulum](repolar/opentodoapp--opentodo.md) | Kendi sunucunda çalıştırdığın, telefonda ve bilgisayarda çevrimdışı da çalışan açık kaynak görev yöneticisi. |
 
 ### Trend Short t2026-11-29-1 — nexu-io/opengame · [video](https://www.youtube.com/shorts/7YOjLiiN6Dk) · [kurulum](repolar/nexu-io--opengame.md)
 
@@ -389,6 +413,7 @@
 | [earendil-works/pi](https://github.com/earendil-works/pi) | [kurulum](repolar/earendil-works--pi.md) | Eklentiler, skill'ler ve temalarla kendine göre şekillendirdiğin, terminalde çalışan sade ve genişletilebilir coding agent. | [2026-W48-3 bölümü](bolumler/2026-W48-3.md) |
 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | [kurulum](repolar/elementalsouls--claude-bughunter.md) | Claude Code'a bug bounty ve yetkili red team çalışmaları için 83 skill ve 15 slash command ekleyen açık kaynak skill paketi. | trend Short t2026-11-22-1 · [video](https://www.youtube.com/shorts/f3WEs5AItdQ) |
 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | [kurulum](repolar/erkamyaman--rust-anything.md) | Uygulamanı parça parça Rust'a taşırken her parçayı özgün kodun kaydedilmiş davranışıyla karşılaştıran CLI ve MCP sunucusu. | trend Short t2026-11-20-1 · [video](https://www.youtube.com/shorts/iAcY8hOe-z4) |
+| [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) | [kurulum](repolar/ersinkoc--phonebox.md) | Eski bir Android telefonu Windows, Linux ve macOS bilgisayar için dokunmatik masaüstü paneline çeviren açık kaynak araç. | trend Short t2026-12-01-2 · henüz yüklenmedi |
 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | [kurulum](repolar/firecrawl--firecrawl.md) | Web sitelerini AI agent'lar için temiz markdown'a çeviren; kendi bilgisayarında tek dosya olarak, bulutta ya da kendi sunucunda çalışan scrape, crawl ve arama aracı. | [2026-W48-2 bölümü](bolumler/2026-W48-2.md) |
 | [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec) | [kurulum](repolar/fission-ai--openspec.md) | AI coding asistanıyla kod yazmadan önce ne yapılacağını sade Markdown spec'lerde anlaştıran hafif Spec-Driven Development aracı. | [2026-W48-3 bölümü](bolumler/2026-W48-3.md) |
 | [FlashML-org/FreeVideo](https://github.com/FlashML-org/FreeVideo) | [kurulum](repolar/flashml-org--freevideo.md) | MiniMax H3 video modelini 8 GB VRAM'li ekran kartında, kendi bilgisayarında çalıştıran ComfyUI plugin'i ve tek tıkla kurulum aracı. | [2026-W48-2 bölümü](bolumler/2026-W48-2.md) |
@@ -412,7 +437,7 @@
 | [lightpanda-io/browser](https://github.com/lightpanda-io/browser) | [kurulum](repolar/lightpanda-io--browser.md) | Zig ile sıfırdan yazılmış, Chromium'dan çok daha hafif, AI agent'ları ve web otomasyonu için tasarlanmış headless browser. | Günün Reposu g08 · [video](https://www.youtube.com/watch?v=sY2kfpbK-p8) |
 | [localsend/localsend](https://github.com/localsend/localsend) | [kurulum](repolar/localsend--localsend.md) | Aynı yerel ağdaki cihazlar arasında internet ve sunucu olmadan dosya ve mesaj paylaşan açık kaynak AirDrop alternatifi. | Günün Reposu g02 · [video](https://www.youtube.com/watch?v=1IylBcEQ17w) |
 | [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) | [kurulum](repolar/louislam--uptime-kuma.md) | Sitelerini, sunucularını ve servislerini kendi sunucunda izleyip kesintide Telegram, Slack, e-posta gibi 90'dan fazla kanaldan haber veren, durum sayfası da sunan izleme aracı. | [2026-W48 bölümü](bolumler/2026-W48.md) |
-| [malisper/pgrust](https://github.com/malisper/pgrust) | [kurulum](repolar/malisper--pgrust.md) | Rust ile yeniden yazılmış, Postgres 18 ile wire ve SQL uyumlu, Postgres verisi üzerinde hızlı analiz için tasarlanmış veritabanı. | trend Short t2026-11-30-3 · henüz yüklenmedi |
+| [malisper/pgrust](https://github.com/malisper/pgrust) | [kurulum](repolar/malisper--pgrust.md) | Rust ile yeniden yazılmış, Postgres 18 ile wire ve SQL uyumlu, Postgres verisi üzerinde hızlı analiz için tasarlanmış veritabanı. | trend Short t2026-11-30-3 · [video](https://www.youtube.com/shorts/tEYhwQNy_5A) |
 | [marclou/mailcheap](https://github.com/marclou/mailcheap) | [kurulum](repolar/marclou--mailcheap.md) | Bülten yazıp listene gönderen ve web'de yayımlayan, kendi sunucuna kurup kendi Amazon SES ya da PostShiba hesabınla çalıştırabildiğin açık kaynak bülten uygulaması. | trend Short t2026-11-26-1 · [video](https://www.youtube.com/shorts/2ZupLXdnIhk) |
 | [mattpocock/skills](https://github.com/mattpocock/skills) | [kurulum](repolar/mattpocock--skills.md) | Matt Pocock'un Claude Code, Codex ve benzeri coding agent'lar için günlük mühendislik skill paketi (grill-me, tdd, triage). | [2026-W45 bölümü](bolumler/2026-W45.md) |
 | [meta/astryx](https://github.com/meta/astryx) | [kurulum](repolar/meta--astryx.md) | Meta'nın React 19 ve StyleX üzerine kurulu, 150'den fazla bileşen, tema ve CLI ile gelen, agent'lara hazır açık kaynak design system'ı. | trend Short t2026-11-12-1 · [video](https://www.youtube.com/shorts/UuXvMFLqKHI) |
@@ -428,7 +453,7 @@
 | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | [kurulum](repolar/obsidianmd--obsidian-skills.md) | Obsidian ekibinin resmî agent skill paketi; agent'ına Obsidian Markdown, Bases, JSON Canvas ve Obsidian CLI kullanmayı öğretir. | [2026-W48 bölümü](bolumler/2026-W48.md) |
 | [openai/codex-security](https://github.com/openai/codex-security) | [kurulum](repolar/openai--codex-security.md) | Kodundaki güvenlik açıklarını bulan, doğrulayan ve düzelten OpenAI'ın CLI ve TypeScript SDK'sı. | trend Short t2026-11-14-1 · [video](https://www.youtube.com/shorts/DDA0Nped1yg) |
 | [OpenBMB/MiniCPM-OCR](https://github.com/OpenBMB/MiniCPM-OCR) | [kurulum](repolar/openbmb--minicpm-ocr.md) | İngilizce ve Çince belgeleri, PDF'leri ve görselleri Markdown ya da JSON'a çeviren, sonucun güvenilmez bölgelerini ayrı bir modelle puanlayan açık kaynak OCR model ailesi. | trend Short t2026-11-27-1 · [video](https://www.youtube.com/shorts/n2MOceNOsYs) |
-| [OpenTodoApp/OpenTodo](https://github.com/OpenTodoApp/OpenTodo) | [kurulum](repolar/opentodoapp--opentodo.md) | Kendi sunucunda çalıştırdığın, telefonda ve bilgisayarda çevrimdışı da çalışan açık kaynak görev yöneticisi. | trend Short t2026-11-30-1 · henüz yüklenmedi |
+| [OpenTodoApp/OpenTodo](https://github.com/OpenTodoApp/OpenTodo) | [kurulum](repolar/opentodoapp--opentodo.md) | Kendi sunucunda çalıştırdığın, telefonda ve bilgisayarda çevrimdışı da çalışan açık kaynak görev yöneticisi. | trend Short t2026-11-30-1 · [video](https://www.youtube.com/shorts/OAxrgLQ0IUo) |
 | [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) | [kurulum](repolar/openvinotoolkit--openvino.md) | Derin öğrenme modellerini optimize edip CPU, GPU ve NPU üzerinde hızlı çalıştıran açık kaynak inference araç takımı. | [2026-W48-2 bölümü](bolumler/2026-W48-2.md) |
 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | [kurulum](repolar/pingdotgg--t3code.md) | Bilgisayarındaki coding agent'ları (Claude Code, Codex, Cursor…) masaüstü, web ve telefondan tek arayüzle yöneten açık kaynak kontrol düzlemi. | [2026-W45 bölümü](bolumler/2026-W45.md) |
 | [ranxianglei/billion-context](https://github.com/ranxianglei/billion-context) | [kurulum](repolar/ranxianglei--billion-context.md) | Coding agent ile model API'si arasına giren, konuşma geçmişini özetleyerek sıkıştıran ve günlerce süren tek oturuma izin veren proxy. | Günün Reposu g07 · [video](https://www.youtube.com/watch?v=ORr4Kmvx4dQ) |
@@ -437,7 +462,7 @@
 | [RunanywhereAI/trnrt](https://github.com/RunanywhereAI/trnrt) | [kurulum](repolar/runanywhereai--trnrt.md) | Büyük dil modellerini AWS Trainium üzerinde çalıştırıp OpenAI uyumlu API ile sunan açık kaynak inference motoru. | trend Short t2026-11-23-1 · [video](https://www.youtube.com/shorts/dHdzS5edkoc) |
 | [rustdesk/rustdesk](https://github.com/rustdesk/rustdesk) | [kurulum](repolar/rustdesk--rustdesk.md) | Kendi sunucunda barındırabildiğin, Rust ile yazılmış açık kaynak uzak masaüstü uygulaması; TeamViewer alternatifi. | [2026-W48-2 bölümü](bolumler/2026-W48-2.md) |
 | [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) | [kurulum](repolar/sherlock-project--sherlock.md) | Bir kullanıcı adının 400'den fazla sosyal ağda hesabı olup olmadığını komut satırından tarayan açık kaynak OSINT aracı. | [2026-W46 bölümü](bolumler/2026-W46.md) |
-| [sveltejs/svelte](https://github.com/sveltejs/svelte) | [kurulum](repolar/sveltejs--svelte.md) | Declarative component'leri DOM'u yalnızca gereken yerde güncelleyen JavaScript'e çeviren web arayüzü compiler'ı. | trend Short t2026-11-30-2 · henüz yüklenmedi |
+| [sveltejs/svelte](https://github.com/sveltejs/svelte) | [kurulum](repolar/sveltejs--svelte.md) | Declarative component'leri DOM'u yalnızca gereken yerde güncelleyen JavaScript'e çeviren web arayüzü compiler'ı. | trend Short t2026-11-30-2 · [video](https://www.youtube.com/shorts/pIMa0-ZJhOU) |
 | [t8y2/dbx](https://github.com/t8y2/dbx) | [kurulum](repolar/t8y2--dbx.md) | MySQL, PostgreSQL, Redis, MongoDB dahil 100'den fazla veritabanını tek 25 MB'lık uygulamadan yöneten, AI asistanlı ve MCP sunuculu açık kaynak veritabanı istemcisi. | [2026-W48-3 bölümü](bolumler/2026-W48-3.md) |
 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | [kurulum](repolar/thedotmack--claude-mem.md) | Coding agent'ın oturumlar arasında unuttuğu bağlamı kaydedip sıkıştıran ve sonraki oturuma geri veren kalıcı hafıza eklentisi. | [2026-W45 bölümü](bolumler/2026-W45.md) |
 | [tobi/qmd](https://github.com/tobi/qmd) | [kurulum](repolar/tobi--qmd.md) | Markdown notlarını, toplantı dökümlerini ve belgeleri anahtar kelime, anlam ve LLM sıralamasıyla tamamen bilgisayarında arayan, agent'lar için MCP sunucusu da sunan CLI arama motoru. | [2026-W48 bölümü](bolumler/2026-W48.md) |
