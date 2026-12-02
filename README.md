@@ -11,6 +11,14 @@
 
 ## Bölüme göre
 
+### Trend Short t2026-12-01-2 — ersinkoc/phonebox · [video](https://www.youtube.com/shorts/ie9vDCXh2Ww) · [kurulum](repolar/ersinkoc--phonebox.md)
+
+*phonebox: Eski Android telefonu bilgisayarına panel yapar*
+
+| # | Repo | Belge | Özet |
+|---|---|---|---|
+| 1 | [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) | [kurulum](repolar/ersinkoc--phonebox.md) | Eski bir Android telefonu Windows, Linux ve macOS bilgisayar için dokunmatik masaüstü paneline çeviren açık kaynak araç. |
+
 ### Trend Short t2026-11-30-3 — malisper/pgrust · [video](https://www.youtube.com/shorts/tEYhwQNy_5A) · [kurulum](repolar/malisper--pgrust.md)
 
 *pgrust: Postgres verin üzerinde hızlı analiz, mevcut araçlarla*
@@ -399,6 +407,7 @@
 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | [kurulum](repolar/cathrynlavery--diagram-design.md) | Coding agent'ına, markanın renk ve yazı tipleriyle tek dosyalık HTML + SVG diyagramlar çizdiren agent skill. | trend Short t2026-11-23-2 · [video](https://www.youtube.com/shorts/sdmSNREjIvM) |
 | [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot) | [kurulum](repolar/chatwoot--chatwoot.md) | Intercom ve Zendesk'e açık kaynak alternatif: canlı sohbet, e-posta ve WhatsApp'ı tek gelen kutusunda toplayan destek masası. | Günün Reposu g06 · [video](https://www.youtube.com/watch?v=mr15xc16DgQ) |
 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | [kurulum](repolar/chromedevtools--chrome-devtools-mcp.md) | Coding agent'ının canlı bir Chrome tarayıcısını yönetip incelemesini sağlayan, Chrome DevTools'u MCP sunucusu ve CLI olarak sunan araç. | [2026-W47 bölümü](bolumler/2026-W47.md) |
+| [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy) | [kurulum](repolar/clipy-recorder--clipy.md) | AI agent'larına video izleten ve ekranını gösteren, kayıtları agent'ın okuyabileceği AREC dosyasına çeviren açık kaynak ekran kaydedici. | trend Short t2026-12-02-1 · henüz yüklenmedi |
 | [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph) | [kurulum](repolar/colbymchenry--codegraph.md) | Kod tabanının sembol, çağrı ve bağımlılık grafiğini önceden çıkarıp MCP üzerinden coding agent'lara tek çağrıda veren, tamamen yerel çalışan araç. | [2026-W48-3 bölümü](bolumler/2026-W48-3.md) |
 | [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) | [kurulum](repolar/copilotkit--openbot.md) | Her birine kendi tarayıcısı, dosyaları ve araçları verilen, her adımı onaya bağlanıp kaydedilen AI çalışma arkadaşları için kendi sunucunda çalışan açık kaynak çalışma alanı. | [2026-W46 bölümü](bolumler/2026-W46.md) |
 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | [kurulum](repolar/coreyhaines31--marketingskills.md) | Claude Code, Codex ve Cursor gibi agent'lara CRO, copywriting, SEO ve analytics bilgisi katan açık kaynak pazarlama skill koleksiyonu. | Günün Reposu g09 · [video](https://www.youtube.com/watch?v=0-jhhrzIuw8) |
@@ -413,7 +422,7 @@
 | [earendil-works/pi](https://github.com/earendil-works/pi) | [kurulum](repolar/earendil-works--pi.md) | Eklentiler, skill'ler ve temalarla kendine göre şekillendirdiğin, terminalde çalışan sade ve genişletilebilir coding agent. | [2026-W48-3 bölümü](bolumler/2026-W48-3.md) |
 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | [kurulum](repolar/elementalsouls--claude-bughunter.md) | Claude Code'a bug bounty ve yetkili red team çalışmaları için 83 skill ve 15 slash command ekleyen açık kaynak skill paketi. | trend Short t2026-11-22-1 · [video](https://www.youtube.com/shorts/f3WEs5AItdQ) |
 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | [kurulum](repolar/erkamyaman--rust-anything.md) | Uygulamanı parça parça Rust'a taşırken her parçayı özgün kodun kaydedilmiş davranışıyla karşılaştıran CLI ve MCP sunucusu. | trend Short t2026-11-20-1 · [video](https://www.youtube.com/shorts/iAcY8hOe-z4) |
-| [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) | [kurulum](repolar/ersinkoc--phonebox.md) | Eski bir Android telefonu Windows, Linux ve macOS bilgisayar için dokunmatik masaüstü paneline çeviren açık kaynak araç. | trend Short t2026-12-01-2 · henüz yüklenmedi |
+| [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) | [kurulum](repolar/ersinkoc--phonebox.md) | Eski bir Android telefonu Windows, Linux ve macOS bilgisayar için dokunmatik masaüstü paneline çeviren açık kaynak araç. | trend Short t2026-12-01-2 · [video](https://www.youtube.com/shorts/ie9vDCXh2Ww) |
 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | [kurulum](repolar/firecrawl--firecrawl.md) | Web sitelerini AI agent'lar için temiz markdown'a çeviren; kendi bilgisayarında tek dosya olarak, bulutta ya da kendi sunucunda çalışan scrape, crawl ve arama aracı. | [2026-W48-2 bölümü](bolumler/2026-W48-2.md) |
 | [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec) | [kurulum](repolar/fission-ai--openspec.md) | AI coding asistanıyla kod yazmadan önce ne yapılacağını sade Markdown spec'lerde anlaştıran hafif Spec-Driven Development aracı. | [2026-W48-3 bölümü](bolumler/2026-W48-3.md) |
 | [FlashML-org/FreeVideo](https://github.com/FlashML-org/FreeVideo) | [kurulum](repolar/flashml-org--freevideo.md) | MiniMax H3 video modelini 8 GB VRAM'li ekran kartında, kendi bilgisayarında çalıştıran ComfyUI plugin'i ve tek tıkla kurulum aracı. | [2026-W48-2 bölümü](bolumler/2026-W48-2.md) |
