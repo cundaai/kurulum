@@ -11,6 +11,23 @@
 
 ## Bölüme göre
 
+### 2026-W49-2 — 30 Kasım – 2 Aralık 2026 (Çarşamba bölümü) · yakında — 2 Ara 12:30 · [bölüm sayfası](bolumler/2026-W49-2.md)
+
+*GitHub'dan İlginç ve İşe Yarar 10 Repo \| 30 Kasım – 2 Aralık 2026*
+
+| # | Repo | Belge | Özet |
+|---|---|---|---|
+| 1 | [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi) | [kurulum](repolar/vxcontrol--pentagi.md) | Yetkili güvenlik testleri için hedefi ve amacı düz yazıyla alıp işi planlayan, araçları yalıtılmış Docker ortamında çalıştıran ve rapor çıkaran, kendi sunucunda barındırılan çok agent'lı sızma testi sistemi. |
+| 2 | [egoist/mygo](https://github.com/egoist/mygo) | [kurulum](repolar/egoist--mygo.md) | Go ile, web arayüzlü ya da GPU'da çizilen yerel arayüzlü, birkaç megabaytlık tek dosya masaüstü (ve telefon) uygulamaları yazmayı sağlayan framework. |
+| 3 | [agentscope-ai/agentscope](https://github.com/agentscope-ai/agentscope) | [kurulum](repolar/agentscope-ai--agentscope.md) | AI agent'ları yazmak ve hazır web arayüzlü, çok kullanıcılı bir agent servisi olarak çalıştırmak için Python agent framework'ü. |
+| 4 | [NYLLON-SOFTWARE/SignuDoc](https://github.com/NYLLON-SOFTWARE/SignuDoc) | [kurulum](repolar/nyllon-software--signudoc.md) | PDF yükleyip imza alanları yerleştirdiğin, imza bağlantıları gönderdiğin ve mühürlü kopyayı denetim sertifikasıyla sakladığın, kendi Vercel hesabında çalışan açık kaynak e-imza uygulaması. |
+| 5 | [datazip-inc/olake-go](https://github.com/datazip-inc/olake-go) | [kurulum](repolar/datazip-inc--olake-go.md) | Postgres, MySQL, MongoDB gibi veritabanlarını, Kafka'yı ve S3'ü web arayüzü ya da CLI ile Apache Iceberg veya Parquet tablolarına kopyalayan açık kaynak veri aktarım motoru. |
+| 6 | [michael-denyer/pstack-claude](https://github.com/michael-denyer/pstack-claude) | [kurulum](repolar/michael-denyer--pstack-claude.md) | Lauren Tan'ın Cursor için yazdığı pstack skill yığınını Claude Code, Codex, Pi, Copilot ve başka agent'lara taşıyan, işi doğru akışa yönlendiren plugin. |
+| 7 | [opensandbox-group/OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) | [kurulum](repolar/opensandbox-group--opensandbox.md) | AI agent'larına kod çalıştırmak, komut vermek, dosya yönetmek ve tarayıcı ya da masaüstü kullanmak için kendi altyapında yalıtılmış sandbox veren açık kaynak çalışma ortamı. |
+| 8 | [appwrite/appwrite](https://github.com/appwrite/appwrite) | [kurulum](repolar/appwrite--appwrite.md) | Kimlik doğrulama, veritabanı, dosya depolama, fonksiyonlar, mesajlaşma, realtime ve hosting'i tek yerde veren, Docker ile kendi sunucuna kurulabilen ve MCP ile agent'lara açılan açık kaynak backend platformu. |
+| 9 | [louis-e/arnis](https://github.com/louis-e/arnis) | [kurulum](repolar/louis-e--arnis.md) | Haritada seçtiğin gerçek bir bölgeyi OpenStreetMap ve yükseklik verisinden Minecraft, Luanti ya da Hytale dünyasına çeviren açık kaynak masaüstü uygulaması. |
+| 10 | [perspective-dev/perspective](https://github.com/perspective-dev/perspective) | [kurulum](repolar/perspective-dev--perspective.md) | Büyük ve canlı akan veri setleri için tarayıcıda WebAssembly ya da sunucuda Python, Node.js ve Rust ile çalışan açık kaynak veri tablosu, pivot tablo ve grafik bileşeni. |
+
 ### Trend Short t2026-12-01-2 — ersinkoc/phonebox · [video](https://www.youtube.com/shorts/ie9vDCXh2Ww) · [kurulum](repolar/ersinkoc--phonebox.md)
 
 *phonebox: Eski Android telefonu bilgisayarına panel yapar*
