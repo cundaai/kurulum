@@ -11,7 +11,7 @@
 
 ## Bölüme göre
 
-### 2026-W49-2 — 30 Kasım – 2 Aralık 2026 (Çarşamba bölümü) · yakında — 2 Ara 12:30 · [bölüm sayfası](bolumler/2026-W49-2.md)
+### 2026-W49-2 — 30 Kasım – 2 Aralık 2026 (Çarşamba bölümü) · [video](https://www.youtube.com/watch?v=tqC0qDgWUKs) · [bölüm sayfası](bolumler/2026-W49-2.md)
 
 *GitHub'dan İlginç ve İşe Yarar 10 Repo \| 30 Kasım – 2 Aralık 2026*
 
@@ -27,6 +27,14 @@
 | 8 | [appwrite/appwrite](https://github.com/appwrite/appwrite) | [kurulum](repolar/appwrite--appwrite.md) | Kimlik doğrulama, veritabanı, dosya depolama, fonksiyonlar, mesajlaşma, realtime ve hosting'i tek yerde veren, Docker ile kendi sunucuna kurulabilen ve MCP ile agent'lara açılan açık kaynak backend platformu. |
 | 9 | [louis-e/arnis](https://github.com/louis-e/arnis) | [kurulum](repolar/louis-e--arnis.md) | Haritada seçtiğin gerçek bir bölgeyi OpenStreetMap ve yükseklik verisinden Minecraft, Luanti ya da Hytale dünyasına çeviren açık kaynak masaüstü uygulaması. |
 | 10 | [perspective-dev/perspective](https://github.com/perspective-dev/perspective) | [kurulum](repolar/perspective-dev--perspective.md) | Büyük ve canlı akan veri setleri için tarayıcıda WebAssembly ya da sunucuda Python, Node.js ve Rust ile çalışan açık kaynak veri tablosu, pivot tablo ve grafik bileşeni. |
+
+### Trend Short t2026-12-02-1 — clipy-recorder/clipy · [video](https://www.youtube.com/shorts/RQ7PIq7G6gs) · [kurulum](repolar/clipy-recorder--clipy.md)
+
+*clipy: Agent'ına videoyu izletir, ekranını gösterir*
+
+| # | Repo | Belge | Özet |
+|---|---|---|---|
+| 1 | [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy) | [kurulum](repolar/clipy-recorder--clipy.md) | AI agent'larına video izleten ve ekranını gösteren, kayıtları agent'ın okuyabileceği AREC dosyasına çeviren açık kaynak ekran kaydedici. |
 
 ### Trend Short t2026-12-01-2 — ersinkoc/phonebox · [video](https://www.youtube.com/shorts/ie9vDCXh2Ww) · [kurulum](repolar/ersinkoc--phonebox.md)
 
@@ -426,7 +434,7 @@
 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | [kurulum](repolar/cathrynlavery--diagram-design.md) | Coding agent'ına, markanın renk ve yazı tipleriyle tek dosyalık HTML + SVG diyagramlar çizdiren agent skill. | trend Short t2026-11-23-2 · [video](https://www.youtube.com/shorts/sdmSNREjIvM) |
 | [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot) | [kurulum](repolar/chatwoot--chatwoot.md) | Intercom ve Zendesk'e açık kaynak alternatif: canlı sohbet, e-posta ve WhatsApp'ı tek gelen kutusunda toplayan destek masası. | Günün Reposu g06 · [video](https://www.youtube.com/watch?v=mr15xc16DgQ) |
 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | [kurulum](repolar/chromedevtools--chrome-devtools-mcp.md) | Coding agent'ının canlı bir Chrome tarayıcısını yönetip incelemesini sağlayan, Chrome DevTools'u MCP sunucusu ve CLI olarak sunan araç. | [2026-W47 bölümü](bolumler/2026-W47.md) |
-| [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy) | [kurulum](repolar/clipy-recorder--clipy.md) | AI agent'larına video izleten ve ekranını gösteren, kayıtları agent'ın okuyabileceği AREC dosyasına çeviren açık kaynak ekran kaydedici. | trend Short t2026-12-02-1 · henüz yüklenmedi |
+| [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy) | [kurulum](repolar/clipy-recorder--clipy.md) | AI agent'larına video izleten ve ekranını gösteren, kayıtları agent'ın okuyabileceği AREC dosyasına çeviren açık kaynak ekran kaydedici. | trend Short t2026-12-02-1 · [video](https://www.youtube.com/shorts/RQ7PIq7G6gs) |
 | [colbymchenry/codegraph](https://github.com/colbymchenry/codegraph) | [kurulum](repolar/colbymchenry--codegraph.md) | Kod tabanının sembol, çağrı ve bağımlılık grafiğini önceden çıkarıp MCP üzerinden coding agent'lara tek çağrıda veren, tamamen yerel çalışan araç. | [2026-W48-3 bölümü](bolumler/2026-W48-3.md) |
 | [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot) | [kurulum](repolar/copilotkit--openbot.md) | Her birine kendi tarayıcısı, dosyaları ve araçları verilen, her adımı onaya bağlanıp kaydedilen AI çalışma arkadaşları için kendi sunucunda çalışan açık kaynak çalışma alanı. | [2026-W46 bölümü](bolumler/2026-W46.md) |
 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | [kurulum](repolar/coreyhaines31--marketingskills.md) | Claude Code, Codex ve Cursor gibi agent'lara CRO, copywriting, SEO ve analytics bilgisi katan açık kaynak pazarlama skill koleksiyonu. | Günün Reposu g09 · [video](https://www.youtube.com/watch?v=0-jhhrzIuw8) |
@@ -489,6 +497,7 @@
 | [opensandbox-group/OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) | [kurulum](repolar/opensandbox-group--opensandbox.md) | AI agent'larına kod çalıştırmak, komut vermek, dosya yönetmek ve tarayıcı ya da masaüstü kullanmak için kendi altyapında yalıtılmış sandbox veren açık kaynak çalışma ortamı. | [2026-W49-2 bölümü](bolumler/2026-W49-2.md) |
 | [OpenTodoApp/OpenTodo](https://github.com/OpenTodoApp/OpenTodo) | [kurulum](repolar/opentodoapp--opentodo.md) | Kendi sunucunda çalıştırdığın, telefonda ve bilgisayarda çevrimdışı da çalışan açık kaynak görev yöneticisi. | trend Short t2026-11-30-1 · [video](https://www.youtube.com/shorts/OAxrgLQ0IUo) |
 | [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) | [kurulum](repolar/openvinotoolkit--openvino.md) | Derin öğrenme modellerini optimize edip CPU, GPU ve NPU üzerinde hızlı çalıştıran açık kaynak inference araç takımı. | [2026-W48-2 bölümü](bolumler/2026-W48-2.md) |
+| [OpenWhispr/openwhispr](https://github.com/OpenWhispr/openwhispr) | [kurulum](repolar/openwhispr--openwhispr.md) | Bir kısayolla konuştuğunu her uygulamada imlecin olduğu yere yazan, yerel ya da bulut modelleriyle çalışan açık kaynak masaüstü dikte uygulaması. | trend Short t2026-12-03-1 · henüz yüklenmedi |
 | [perspective-dev/perspective](https://github.com/perspective-dev/perspective) | [kurulum](repolar/perspective-dev--perspective.md) | Büyük ve canlı akan veri setleri için tarayıcıda WebAssembly ya da sunucuda Python, Node.js ve Rust ile çalışan açık kaynak veri tablosu, pivot tablo ve grafik bileşeni. | [2026-W49-2 bölümü](bolumler/2026-W49-2.md) |
 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | [kurulum](repolar/pingdotgg--t3code.md) | Bilgisayarındaki coding agent'ları (Claude Code, Codex, Cursor…) masaüstü, web ve telefondan tek arayüzle yöneten açık kaynak kontrol düzlemi. | [2026-W45 bölümü](bolumler/2026-W45.md) |
 | [ranxianglei/billion-context](https://github.com/ranxianglei/billion-context) | [kurulum](repolar/ranxianglei--billion-context.md) | Coding agent ile model API'si arasına giren, konuşma geçmişini özetleyerek sıkıştıran ve günlerce süren tek oturuma izin veren proxy. | Günün Reposu g07 · [video](https://www.youtube.com/watch?v=ORr4Kmvx4dQ) |
