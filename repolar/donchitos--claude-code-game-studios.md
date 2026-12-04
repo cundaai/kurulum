@@ -79,6 +79,7 @@ Nereden başlayacağını bilmiyorsan `/start` durumunu sorar ve doğru akışa 
 - Belgeler: README; ayar şeması `.claude/docs/effects-map.md`; [UPGRADING.md](https://github.com/Donchitos/Claude-Code-Game-Studios/blob/main/UPGRADING.md); [GitHub Discussions](https://github.com/Donchitos/Claude-Code-Game-Studios/discussions)
 - Sürümler: https://github.com/Donchitos/Claude-Code-Game-Studios/releases
 - Lisans: https://github.com/Donchitos/Claude-Code-Game-Studios/blob/main/LICENSE
+- Kurulum videosu (10 Aralık 2026 12:30'dan itibaren yayında): https://www.youtube.com/watch?v=TxDen8BwozY
 
 ---
 

@@ -126,6 +126,7 @@ Create a video with the topic "How AI is changing everyday life."
 - PyPI paketi: https://pypi.org/project/mpt/
 - Issues: https://github.com/harry0703/MoneyPrinterTurbo/issues
 - Video: Haftanın Popüler Repoları, 9–15 Kasım 2026 bölümü (listenin 8. sırası)
+- Kurulum videosu (8 Aralık 2026 12:30'dan itibaren yayında): https://www.youtube.com/watch?v=thQUoajCBrk
 
 ---
 
