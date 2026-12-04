@@ -11,6 +11,14 @@
 
 ## Bölüme göre
 
+### Trend Short t2026-12-03-1 — OpenWhispr/openwhispr · [video](https://www.youtube.com/shorts/p5zOJetBo5g) · [kurulum](repolar/openwhispr--openwhispr.md)
+
+*Wispr Flow'a boşuna para ödeme: openwhispr*
+
+| # | Repo | Belge | Özet |
+|---|---|---|---|
+| 1 | [OpenWhispr/openwhispr](https://github.com/OpenWhispr/openwhispr) | [kurulum](repolar/openwhispr--openwhispr.md) | Bir kısayolla konuştuğunu her uygulamada imlecin olduğu yere yazan, yerel ya da bulut modelleriyle çalışan açık kaynak masaüstü dikte uygulaması. |
+
 ### 2026-W49-2 — 30 Kasım – 2 Aralık 2026 (Çarşamba bölümü) · [video](https://www.youtube.com/watch?v=tqC0qDgWUKs) · [bölüm sayfası](bolumler/2026-W49-2.md)
 
 *GitHub'dan İlginç ve İşe Yarar 10 Repo \| 30 Kasım – 2 Aralık 2026*
@@ -441,6 +449,7 @@
 | [crmne/zapfast](https://github.com/crmne/zapfast) | [kurulum](repolar/crmne--zapfast.md) | Rust ve egui ile yazılmış, tarayıcı motoru olmayan, Linux, macOS ve Windows için hafif ve hızlı resmî olmayan WhatsApp masaüstü uygulaması. | [2026-W48 bölümü](bolumler/2026-W48.md) |
 | [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | [kurulum](repolar/d4vinci--scrapling.md) | Hızlı HTTP, stealth tarayıcı, güçlü parser ve eşzamanlı spider'ları tek pakette toplayan Python web scraping çatısı. | [2026-W45 bölümü](bolumler/2026-W45.md) |
 | [datazip-inc/olake-go](https://github.com/datazip-inc/olake-go) | [kurulum](repolar/datazip-inc--olake-go.md) | Postgres, MySQL, MongoDB gibi veritabanlarını, Kafka'yı ve S3'ü web arayüzü ya da CLI ile Apache Iceberg veya Parquet tablolarına kopyalayan açık kaynak veri aktarım motoru. | [2026-W49-2 bölümü](bolumler/2026-W49-2.md) |
+| [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | [kurulum](repolar/deadinternetstudios--100x-engineer-skill.md) | Claude Code, Cursor, Codex ve Pi için işi küçük bloklara bölüp her bloğu formal verification ile denetleyen, ikinci bir modelle inceleyip kanıtlı rapor yazan açık kaynak skill. | trend Short t2026-12-04-1 · henüz yüklenmedi |
 | [DeanChensj/jiangshan-map](https://github.com/DeanChensj/jiangshan-map) | [kurulum](repolar/deanchensj--jiangshan-map.md) | Çin tarihini MÖ 403'ten bugüne 18 dönem ve 200'den fazla sınır haritasıyla zaman çizelgesinde gezdiren, şehirlerin eski adlarını ve şiir rotalarını gösteren etkileşimli tarih atlası. | [2026-W48 bölümü](bolumler/2026-W48.md) |
 | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | [kurulum](repolar/debpalash--voicestudio.md) | Ses klonlama, ses tasarımı, video dublajı, dikte ve transkripsiyonu kendi cihazında yerel modellerle yapan açık kaynak ses stüdyosu. | trend Short t2026-11-21-1 · [video](https://www.youtube.com/shorts/4galXC2i6ns) |
 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | [kurulum](repolar/dietrichgebert--ponytail.md) | AI coding agent'ına "yalnız gerekeni yaz" kuralını öğreten, daha az kodla aynı işi yaptıran skill ve plugin. | [2026-W48-2 bölümü](bolumler/2026-W48-2.md) |
@@ -497,7 +506,7 @@
 | [opensandbox-group/OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) | [kurulum](repolar/opensandbox-group--opensandbox.md) | AI agent'larına kod çalıştırmak, komut vermek, dosya yönetmek ve tarayıcı ya da masaüstü kullanmak için kendi altyapında yalıtılmış sandbox veren açık kaynak çalışma ortamı. | [2026-W49-2 bölümü](bolumler/2026-W49-2.md) |
 | [OpenTodoApp/OpenTodo](https://github.com/OpenTodoApp/OpenTodo) | [kurulum](repolar/opentodoapp--opentodo.md) | Kendi sunucunda çalıştırdığın, telefonda ve bilgisayarda çevrimdışı da çalışan açık kaynak görev yöneticisi. | trend Short t2026-11-30-1 · [video](https://www.youtube.com/shorts/OAxrgLQ0IUo) |
 | [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) | [kurulum](repolar/openvinotoolkit--openvino.md) | Derin öğrenme modellerini optimize edip CPU, GPU ve NPU üzerinde hızlı çalıştıran açık kaynak inference araç takımı. | [2026-W48-2 bölümü](bolumler/2026-W48-2.md) |
-| [OpenWhispr/openwhispr](https://github.com/OpenWhispr/openwhispr) | [kurulum](repolar/openwhispr--openwhispr.md) | Bir kısayolla konuştuğunu her uygulamada imlecin olduğu yere yazan, yerel ya da bulut modelleriyle çalışan açık kaynak masaüstü dikte uygulaması. | trend Short t2026-12-03-1 · henüz yüklenmedi |
+| [OpenWhispr/openwhispr](https://github.com/OpenWhispr/openwhispr) | [kurulum](repolar/openwhispr--openwhispr.md) | Bir kısayolla konuştuğunu her uygulamada imlecin olduğu yere yazan, yerel ya da bulut modelleriyle çalışan açık kaynak masaüstü dikte uygulaması. | trend Short t2026-12-03-1 · [video](https://www.youtube.com/shorts/p5zOJetBo5g) |
 | [perspective-dev/perspective](https://github.com/perspective-dev/perspective) | [kurulum](repolar/perspective-dev--perspective.md) | Büyük ve canlı akan veri setleri için tarayıcıda WebAssembly ya da sunucuda Python, Node.js ve Rust ile çalışan açık kaynak veri tablosu, pivot tablo ve grafik bileşeni. | [2026-W49-2 bölümü](bolumler/2026-W49-2.md) |
 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | [kurulum](repolar/pingdotgg--t3code.md) | Bilgisayarındaki coding agent'ları (Claude Code, Codex, Cursor…) masaüstü, web ve telefondan tek arayüzle yöneten açık kaynak kontrol düzlemi. | [2026-W45 bölümü](bolumler/2026-W45.md) |
 | [ranxianglei/billion-context](https://github.com/ranxianglei/billion-context) | [kurulum](repolar/ranxianglei--billion-context.md) | Coding agent ile model API'si arasına giren, konuşma geçmişini özetleyerek sıkıştıran ve günlerce süren tek oturuma izin veren proxy. | Günün Reposu g07 · [video](https://www.youtube.com/watch?v=ORr4Kmvx4dQ) |
