@@ -11,7 +11,7 @@
 
 ## Bölüme göre
 
-### 2026-W49-3 — 2–4 Aralık 2026 (Cuma bölümü) · yakında — 4 Ara 12:30 · [bölüm sayfası](bolumler/2026-W49-3.md)
+### 2026-W49-3 — 2–4 Aralık 2026 (Cuma bölümü) · [video](https://www.youtube.com/watch?v=_J1YrJsOimE) · [bölüm sayfası](bolumler/2026-W49-3.md)
 
 *GitHub'dan İlginç ve İşe Yarar 10 Repo \| 2–4 Aralık 2026*
 
@@ -27,6 +27,14 @@
 | 8 | [awslabs/cli-agent-orchestrator](https://github.com/awslabs/cli-agent-orchestrator) | [kurulum](repolar/awslabs--cli-agent-orchestrator.md) | Claude Code, Kiro, Codex gibi AI coding CLI'larını ayrı tmux oturumlarında çalıştırıp bir supervisor agent'ın işi uzman agent'lara paralel ya da sırayla dağıtmasını sağlayan AWS aracı. |
 | 9 | [samuelgursky/davinci-resolve-mcp](https://github.com/samuelgursky/davinci-resolve-mcp) | [kurulum](repolar/samuelgursky--davinci-resolve-mcp.md) | AI asistanlarının DaVinci Resolve Studio'yu resmî Scripting API üzerinden kurgu, renk, render ve medya düzeni işlerinde yönetmesini sağlayan MCP server. |
 | 10 | [nats-io/nats-server](https://github.com/nats-io/nats-server) | [kurulum](repolar/nats-io--nats-server.md) | Servisler, cihazlar ve uygulamalar arasında hızlı ve güvenli mesajlaşma sağlayan CNCF projesi NATS'in Go ile yazılmış sunucusu. |
+
+### Trend Short t2026-12-04-1 — DeadInternetStudios/100x-engineer-skill · [video](https://www.youtube.com/shorts/9pSJtYVTAto) · [kurulum](repolar/deadinternetstudios--100x-engineer-skill.md)
+
+*100x-engineer-skill: Agent'ın yarım bıraktığı kodu doğrulayıp bitirir*
+
+| # | Repo | Belge | Özet |
+|---|---|---|---|
+| 1 | [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | [kurulum](repolar/deadinternetstudios--100x-engineer-skill.md) | Claude Code, Cursor, Codex ve Pi için işi küçük bloklara bölüp her bloğu formal verification ile denetleyen, ikinci bir modelle inceleyip kanıtlı rapor yazan açık kaynak skill. |
 
 ### Trend Short t2026-12-03-1 — OpenWhispr/openwhispr · [video](https://www.youtube.com/shorts/p5zOJetBo5g) · [kurulum](repolar/openwhispr--openwhispr.md)
 
@@ -467,7 +475,7 @@
 | [crmne/zapfast](https://github.com/crmne/zapfast) | [kurulum](repolar/crmne--zapfast.md) | Rust ve egui ile yazılmış, tarayıcı motoru olmayan, Linux, macOS ve Windows için hafif ve hızlı resmî olmayan WhatsApp masaüstü uygulaması. | [2026-W48 bölümü](bolumler/2026-W48.md) |
 | [D4Vinci/Scrapling](https://github.com/D4Vinci/Scrapling) | [kurulum](repolar/d4vinci--scrapling.md) | Hızlı HTTP, stealth tarayıcı, güçlü parser ve eşzamanlı spider'ları tek pakette toplayan Python web scraping çatısı. | [2026-W45 bölümü](bolumler/2026-W45.md) |
 | [datazip-inc/olake-go](https://github.com/datazip-inc/olake-go) | [kurulum](repolar/datazip-inc--olake-go.md) | Postgres, MySQL, MongoDB gibi veritabanlarını, Kafka'yı ve S3'ü web arayüzü ya da CLI ile Apache Iceberg veya Parquet tablolarına kopyalayan açık kaynak veri aktarım motoru. | [2026-W49-2 bölümü](bolumler/2026-W49-2.md) |
-| [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | [kurulum](repolar/deadinternetstudios--100x-engineer-skill.md) | Claude Code, Cursor, Codex ve Pi için işi küçük bloklara bölüp her bloğu formal verification ile denetleyen, ikinci bir modelle inceleyip kanıtlı rapor yazan açık kaynak skill. | trend Short t2026-12-04-1 · henüz yüklenmedi |
+| [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | [kurulum](repolar/deadinternetstudios--100x-engineer-skill.md) | Claude Code, Cursor, Codex ve Pi için işi küçük bloklara bölüp her bloğu formal verification ile denetleyen, ikinci bir modelle inceleyip kanıtlı rapor yazan açık kaynak skill. | trend Short t2026-12-04-1 · [video](https://www.youtube.com/shorts/9pSJtYVTAto) |
 | [DeanChensj/jiangshan-map](https://github.com/DeanChensj/jiangshan-map) | [kurulum](repolar/deanchensj--jiangshan-map.md) | Çin tarihini MÖ 403'ten bugüne 18 dönem ve 200'den fazla sınır haritasıyla zaman çizelgesinde gezdiren, şehirlerin eski adlarını ve şiir rotalarını gösteren etkileşimli tarih atlası. | [2026-W48 bölümü](bolumler/2026-W48.md) |
 | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | [kurulum](repolar/debpalash--voicestudio.md) | Ses klonlama, ses tasarımı, video dublajı, dikte ve transkripsiyonu kendi cihazında yerel modellerle yapan açık kaynak ses stüdyosu. | trend Short t2026-11-21-1 · [video](https://www.youtube.com/shorts/4galXC2i6ns) |
 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | [kurulum](repolar/dietrichgebert--ponytail.md) | AI coding agent'ına "yalnız gerekeni yaz" kuralını öğreten, daha az kodla aynı işi yaptıran skill ve plugin. | [2026-W48-2 bölümü](bolumler/2026-W48-2.md) |

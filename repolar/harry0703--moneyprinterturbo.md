@@ -2,8 +2,8 @@
 repo: harry0703/MoneyPrinterTurbo
 url: https://github.com/harry0703/MoneyPrinterTurbo
 lisans: MIT
-surum: v1.3.10 (2026-11-07)
-readme_tarihi: 2026-11-16
+surum: v1.3.11 (2026-11-23)
+readme_tarihi: 2026-11-28
 dogrulama: denenmedi
 bolum: 2026-W46
 ozet: Bir konu ya da anahtar kelimeden senaryo, seslendirme, görüntü, altyazı ve müzikle hazır kısa video üreten açık kaynak araç.
@@ -11,7 +11,7 @@ ozet: Bir konu ya da anahtar kelimeden senaryo, seslendirme, görüntü, altyaz�
 
 # MoneyPrinterTurbo — kurulum ve ilk örnek
 
-> **Bu belge, README'nin 16 Kasım 2026 tarihli hâline göre yazıldı; komutlar bu bilgisayarda denenmedi.** Takıldığın yerde önce reponun README'sine ve issues sayfasına bak; eksik ya da yanlış gördüğünde bu depoda issue aç.
+> **Bu belge, README'nin 28 Kasım 2026 tarihli hâline göre yazıldı; komutlar bu bilgisayarda denenmedi.** Takıldığın yerde önce reponun README'sine ve issues sayfasına bak; eksik ya da yanlış gördüğünde bu depoda issue aç.
 
 ## Ne işe yarar
 
@@ -76,7 +76,13 @@ docker compose -f docker-compose.release.yml up
 
 Bu, GitHub Container Registry'deki hazır imajı (`ghcr.io/harry0703/moneyprinterturbo:latest`) çeker; imajı kendin derlemek istersen `docker compose up`.
 
-Windows'ta en hızlı yol: GitHub Releases sayfasının **Assets** bölümündeki `.7z` tek tık paketini indirip aç, önce `update.bat`, sonra `start.bat` dosyasına çift tıkla. Kurulum istemeyenler için README bir Google Colab defteri de veriyor.
+En kısa yol masaüstü uygulaması (README'nin "Download the Desktop App" tablosu; indirme bağlantıları orada):
+
+- macOS 14 ve üstü (Apple Silicon): ARM64 ZIP dosyasını indir, aç, `MoneyPrinterTurbo.app` uygulamasını çalıştır.
+- Windows (x64): x64 ZIP dosyasının tamamını bir klasöre çıkar, `MoneyPrinterTurbo.exe` dosyasına çift tıkla.
+- Ubuntu 22.04 (x64): ZIP dosyasını `unzip` ile aç, `MoneyPrinterTurbo/bin/mpt-desktop` dosyasını çalıştır.
+
+Kurulum istemeyenler için README bir Google Colab defteri de veriyor.
 
 ## İlk çalıştırma
 
@@ -110,14 +116,13 @@ Create a video with the topic "How AI is changing everyday life."
 - `RuntimeError: No ffmpeg exe could be found`: ffmpeg kendiliğinden inemediyse elle indirip `config.toml` içinde `[app]` altındaki `ffmpeg_path` değerini kendi yoluna göre ayarla (README).
 - `OSError: [Errno 24] Too many open files`: açık dosya sınırını `ulimit -n` ile kontrol et, düşükse örneğin `ulimit -n 10240` ile artır (README).
 - Whisper modeli inmiyorsa (`LocalEntryNotFoundError`): `whisper-large-v3` modelini Hugging Face'ten elle indirip `MoneyPrinterTurbo/models/whisper-large-v3` klasörüne koy (README'nin altyazı bölümü).
-- Windows tek tık paketinde Releases'teki `Source code (zip)` dosyası yalnız kaynak koddur; içinde `start.bat` ve `update.bat` yoktur, **Assets** altındaki `.7z` dosyasını indir. WebUI boş açılırsa Chrome ya da Edge kullan (README).
 - Windows'ta proje yolunda Türkçe karakter, özel karakter ya da boşluk olmasın (README).
 
 ## Bağlantılar
 
 - Repo: https://github.com/harry0703/MoneyPrinterTurbo
 - İngilizce README: https://github.com/harry0703/MoneyPrinterTurbo/blob/main/README-en.md
-- Sürümler ve Windows paketi: https://github.com/harry0703/MoneyPrinterTurbo/releases (son sürüm v1.3.10, 7 Kasım 2026)
+- Sürümler ve masaüstü uygulaması: https://github.com/harry0703/MoneyPrinterTurbo/releases (son sürüm v1.3.11, 23 Kasım 2026)
 - PyPI paketi: https://pypi.org/project/mpt/
 - Issues: https://github.com/harry0703/MoneyPrinterTurbo/issues
 - Video: Haftanın Popüler Repoları, 9–15 Kasım 2026 bölümü (listenin 8. sırası)
