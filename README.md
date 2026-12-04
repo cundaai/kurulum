@@ -11,6 +11,23 @@
 
 ## Bölüme göre
 
+### 2026-W49-3 — 2–4 Aralık 2026 (Cuma bölümü) · yakında — 4 Ara 12:30 · [bölüm sayfası](bolumler/2026-W49-3.md)
+
+*GitHub'dan İlginç ve İşe Yarar 10 Repo \| 2–4 Aralık 2026*
+
+| # | Repo | Belge | Özet |
+|---|---|---|---|
+| 1 | [openai/codex-plugin-cc](https://github.com/openai/codex-plugin-cc) | [kurulum](repolar/openai--codex-plugin-cc.md) | Claude Code içinden OpenAI Codex'e kod incelemesi yaptırmayı ve görev devretmeyi sağlayan resmî plugin. |
+| 2 | [wshobson/agents](https://github.com/wshobson/agents) | [kurulum](repolar/wshobson--agents.md) | Claude Code, Codex CLI, Cursor ve başka coding agent'lar için tek kaynaktan üretilen 93 plugin, yüzlerce agent, skill ve komut koleksiyonu. |
+| 3 | [pola-rs/polars](https://github.com/pola-rs/polars) | [kurulum](repolar/pola-rs--polars.md) | Rust ile yazılmış, DataFrame API'si ve SQL ile sorgulanan, çok çekirdekte paralel çalışan hızlı veri analizi motoru. |
+| 4 | [gastownhall/beads](https://github.com/gastownhall/beads) | [kurulum](repolar/gastownhall--beads.md) | Coding agent'lara Markdown planlar yerine bağımlılıkları bilen, Dolt tabanlı kalıcı bir görev ve hafıza grafiği veren CLI aracı (bd). |
+| 5 | [SWE-agent/mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent) | [kurulum](repolar/swe-agent--mini-swe-agent.md) | SWE-bench ekibinin yaklaşık 100 satırlık, yalnız bash kullanan coding agent'ı; komut satırından GitHub issue'su çözer ya da kod görevlerinde yardım eder. |
+| 6 | [oxc-project/tsrs](https://github.com/oxc-project/tsrs) | [kurulum](repolar/oxc-project--tsrs.md) | TypeScript 7 derleyicisinin ve language server'ının Rust'a taşınmış, daha az bellek kullanıp daha hızlı tip denetimi yapmayı hedefleyen beta sürümdeki yerine geçen hâli. |
+| 7 | [tianma-if/edgeever](https://github.com/tianma-if/edgeever) | [kurulum](repolar/tianma-if--edgeever.md) | Cloudflare'in ücretsiz kotasında ya da Docker ile kendi sunucunda çalışan, anında eşitlenen, MCP destekli açık kaynak not uygulaması; Evernote ve Obsidian'a alternatif. |
+| 8 | [awslabs/cli-agent-orchestrator](https://github.com/awslabs/cli-agent-orchestrator) | [kurulum](repolar/awslabs--cli-agent-orchestrator.md) | Claude Code, Kiro, Codex gibi AI coding CLI'larını ayrı tmux oturumlarında çalıştırıp bir supervisor agent'ın işi uzman agent'lara paralel ya da sırayla dağıtmasını sağlayan AWS aracı. |
+| 9 | [samuelgursky/davinci-resolve-mcp](https://github.com/samuelgursky/davinci-resolve-mcp) | [kurulum](repolar/samuelgursky--davinci-resolve-mcp.md) | AI asistanlarının DaVinci Resolve Studio'yu resmî Scripting API üzerinden kurgu, renk, render ve medya düzeni işlerinde yönetmesini sağlayan MCP server. |
+| 10 | [nats-io/nats-server](https://github.com/nats-io/nats-server) | [kurulum](repolar/nats-io--nats-server.md) | Servisler, cihazlar ve uygulamalar arasında hızlı ve güvenli mesajlaşma sağlayan CNCF projesi NATS'in Go ile yazılmış sunucusu. |
+
 ### Trend Short t2026-12-03-1 — OpenWhispr/openwhispr · [video](https://www.youtube.com/shorts/p5zOJetBo5g) · [kurulum](repolar/openwhispr--openwhispr.md)
 
 *Wispr Flow'a boşuna para ödeme: openwhispr*
