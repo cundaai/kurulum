@@ -11,6 +11,26 @@
 
 ## Bölüme göre
 
+### Boşuna para ödeme y2026-W49 — Todoist, Mailchimp, Granola, Wispr Flow, Tableau yerine açık kaynak seçenekler · yakında — 6 Ara 12:30 · [bölüm sayfası](bolumler/yerine-y2026-W49.md)
+
+*Todoist'e, Mailchimp'e boşuna para ödeme: 5 açık kaynak alternatif*
+
+| # | Repo | Belge | Özet |
+|---|---|---|---|
+| 1 | [OpenTodoApp/OpenTodo](https://github.com/OpenTodoApp/OpenTodo) | [kurulum](repolar/opentodoapp--opentodo.md) | Kendi sunucunda çalıştırdığın, telefonda ve bilgisayarda çevrimdışı da çalışan açık kaynak görev yöneticisi. |
+| 2 | [marclou/mailcheap](https://github.com/marclou/mailcheap) | [kurulum](repolar/marclou--mailcheap.md) | Bülten yazıp listene gönderen ve web'de yayımlayan, kendi sunucuna kurup kendi Amazon SES ya da PostShiba hesabınla çalıştırabildiğin açık kaynak bülten uygulaması. |
+| 3 | [FrigadeHQ/yogurt](https://github.com/FrigadeHQ/yogurt) | [kurulum](repolar/frigadehq--yogurt.md) | Toplantıya bot sokmadan sesi bilgisayarında kaydedip yazıya döken, özetleyen ve toplantılar arasında soru cevaplayan açık kaynak masaüstü uygulaması. |
+| 4 | [OpenWhispr/openwhispr](https://github.com/OpenWhispr/openwhispr) | [kurulum](repolar/openwhispr--openwhispr.md) | Bir kısayolla konuştuğunu her uygulamada imlecin olduğu yere yazan, yerel ya da bulut modelleriyle çalışan açık kaynak masaüstü dikte uygulaması. |
+| 5 | [Kanaries/graphic-walker](https://github.com/Kanaries/graphic-walker) | [kurulum](repolar/kanaries--graphic-walker.md) | Sürükle bırakla veri keşfi ve grafik kurmayı sağlayan, tek bir React component'ı olarak uygulamaya gömülebilen açık kaynak görsel analiz aracı. |
+
+### Trend Short t2026-12-05-1 — FrigadeHQ/yogurt · [video](https://www.youtube.com/shorts/vaLdM_7CYGs) · [kurulum](repolar/frigadehq--yogurt.md)
+
+*Granola'ya boşuna para ödeme: yogurt*
+
+| # | Repo | Belge | Özet |
+|---|---|---|---|
+| 1 | [FrigadeHQ/yogurt](https://github.com/FrigadeHQ/yogurt) | [kurulum](repolar/frigadehq--yogurt.md) | Toplantıya bot sokmadan sesi bilgisayarında kaydedip yazıya döken, özetleyen ve toplantılar arasında soru cevaplayan açık kaynak masaüstü uygulaması. |
+
 ### 2026-W49-3 — 2–4 Aralık 2026 (Cuma bölümü) · [video](https://www.youtube.com/watch?v=_J1YrJsOimE) · [bölüm sayfası](bolumler/2026-W49-3.md)
 
 *GitHub'dan İlginç ve İşe Yarar 10 Repo \| 2–4 Aralık 2026*
@@ -491,7 +511,7 @@
 | [Fission-AI/OpenSpec](https://github.com/Fission-AI/OpenSpec) | [kurulum](repolar/fission-ai--openspec.md) | AI coding asistanıyla kod yazmadan önce ne yapılacağını sade Markdown spec'lerde anlaştıran hafif Spec-Driven Development aracı. | [2026-W48-3 bölümü](bolumler/2026-W48-3.md) |
 | [FlashML-org/FreeVideo](https://github.com/FlashML-org/FreeVideo) | [kurulum](repolar/flashml-org--freevideo.md) | MiniMax H3 video modelini 8 GB VRAM'li ekran kartında, kendi bilgisayarında çalıştıran ComfyUI plugin'i ve tek tıkla kurulum aracı. | [2026-W48-2 bölümü](bolumler/2026-W48-2.md) |
 | [floci-io/floci](https://github.com/floci-io/floci) | [kurulum](repolar/floci-io--floci.md) | Hesap ve token istemeyen ücretsiz yerel AWS emülatörü; AWS SDK, CLI ve Terraform'u localhost:4566'ya yöneltirsin. | Günün Reposu g04 · [video](https://www.youtube.com/watch?v=s1W4tKSSr-A) |
-| [FrigadeHQ/yogurt](https://github.com/FrigadeHQ/yogurt) | [kurulum](repolar/frigadehq--yogurt.md) | Toplantıya bot sokmadan sesi bilgisayarında kaydedip yazıya döken, özetleyen ve toplantılar arasında soru cevaplayan açık kaynak masaüstü uygulaması. | trend Short t2026-12-05-1 · henüz yüklenmedi |
+| [FrigadeHQ/yogurt](https://github.com/FrigadeHQ/yogurt) | [kurulum](repolar/frigadehq--yogurt.md) | Toplantıya bot sokmadan sesi bilgisayarında kaydedip yazıya döken, özetleyen ve toplantılar arasında soru cevaplayan açık kaynak masaüstü uygulaması. | trend Short t2026-12-05-1 · [video](https://www.youtube.com/shorts/vaLdM_7CYGs) |
 | [gastownhall/beads](https://github.com/gastownhall/beads) | [kurulum](repolar/gastownhall--beads.md) | Coding agent'lara Markdown planlar yerine bağımlılıkları bilen, Dolt tabanlı kalıcı bir görev ve hafıza grafiği veren CLI aracı (bd). | [2026-W49-3 bölümü](bolumler/2026-W49-3.md) |
 | [getarcaneapp/arcane](https://github.com/getarcaneapp/arcane) | [kurulum](repolar/getarcaneapp--arcane.md) | Docker container'larını, image'larını ve Compose projelerini tarayıcıdan yöneten, kendi sunucuna kurduğun açık kaynak web arayüzü. | [2026-W48-3 bölümü](bolumler/2026-W48-3.md) |
 | [github/spec-kit](https://github.com/github/spec-kit) | [kurulum](repolar/github--spec-kit.md) | Coding agent'lara spec'ten plan, görev ve koda giden yapılı süreçler, şablonlar ve belgelenmiş çıktılar veren GitHub araç seti. | [2026-W45 bölümü](bolumler/2026-W45.md) |
@@ -507,6 +527,7 @@
 | [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | [kurulum](repolar/jingyaogong--minimind.md) | Yaklaşık 64 milyon parametrelik küçük bir dil modelini sıfırdan, tek ekran kartında iki saatte eğitmeyi öğreten açık kaynak proje. | [2026-W47 bölümü](bolumler/2026-W47.md) |
 | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | [kurulum](repolar/juliusbrussee--caveman.md) | Claude Code, Codex, Gemini CLI gibi kodlama ajanlarına daha az token harcatan skill ve yerel proxy; kod birebir kalır. | Günün Reposu g01 · [video](https://www.youtube.com/watch?v=mjaNUVKMbwQ) |
 | [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | [kurulum](repolar/kajisho5--ffmpeg-skill.md) | Coding agent'ına yerel FFmpeg ile video kurgulatan ve çıktıyı ölçüp denetleyen 42 araçlık skill ve MCP sunucusu. | [2026-W47 bölümü](bolumler/2026-W47.md) |
+| [Kanaries/graphic-walker](https://github.com/Kanaries/graphic-walker) | [kurulum](repolar/kanaries--graphic-walker.md) | Sürükle bırakla veri keşfi ve grafik kurmayı sağlayan, tek bir React component'ı olarak uygulamaya gömülebilen açık kaynak görsel analiz aracı. | ["Boşuna para ödeme" derlemesi y2026-W49](bolumler/yerine-y2026-W49.md) |
 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | [kurulum](repolar/leonxlnx--taste-skill.md) | Coding agent'ların sıradan landing page yerine tek tasarım sistemli, gerçek fotoğraflı ve tarayıcıda denetlenmiş profesyonel şirket siteleri kurmasını sağlayan Agent Skill. | [2026-W46 bölümü](bolumler/2026-W46.md) |
 | [libracoder/kiri](https://github.com/libracoder/kiri) | [kurulum](repolar/libracoder--kiri.md) | macOS, Windows ve Linux için Rust ile yazılmış, Docker CLI ve Compose ile çalışan küçük ve hızlı bir container runtime. | trend Short t2026-11-19-1 · [video](https://www.youtube.com/shorts/nR3skSXZcxg) |
 | [lightpanda-io/browser](https://github.com/lightpanda-io/browser) | [kurulum](repolar/lightpanda-io--browser.md) | Zig ile sıfırdan yazılmış, Chromium'dan çok daha hafif, AI agent'ları ve web otomasyonu için tasarlanmış headless browser. | Günün Reposu g08 · [video](https://www.youtube.com/watch?v=sY2kfpbK-p8) |
