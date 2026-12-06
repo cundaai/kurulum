@@ -17,6 +17,8 @@ ozet: Android telefonu basit bir HTTP API ile SMS gönderip alan bir SMS gateway
 
 httpSMS, Android telefonunu bir SMS gateway olarak kullanmanı sağlayan bir servis. Basit bir HTTP API'a istek atıyorsun, servis telefonuna bildirim gönderiyor ve telefon SMS'i yolluyor. Telefona gelen SMS'ler de senin webhook endpoint'ine iletilebiliyor. README'de uçtan uca şifreleme, mesaj süresi dolması ve yük altında geri basınç (back pressure) gibi özellikler listeleniyor. Hazır bulut hizmeti (httpsms.com) var; README ayrıca Docker ile kendi sunucunda barındırmayı adım adım anlatıyor. Backend Go ile yazılmış, lisansı AGPL-3.0.
 
+**Ücretsiz kullanım sınırı:** hazır hizmette (httpsms.com) ücretsiz plan ayda 200 SMS'e kadar gönderim ve alımı kapsıyor; daha fazlası ücretli planlarda. Bu bilgi README'de yok; sitenin fiyat bölümünden 6 Aralık 2026'da okundu ve değişebilir. Kendi sunucunda barındırma adımları aşağıda.
+
 ## Gereksinimler
 
 - Android telefon ve httpSMS Android uygulaması.
@@ -88,4 +90,4 @@ INSERT INTO users (id, api_key, email ) VALUES ('your-system-user-id', 'your-sys
 
 ---
 
-*Bu belge, [Haftanın Popüler Repoları](https://www.youtube.com/@haftaninpopulerrepolari) kanalındaki trend Short t2026-12-06-3 videosu için hazırlandı (video henüz yayında değil). Metin lisansı [CC BY 4.0](../LICENSE) (Cunda AI); README'den alınan komut parçaları kendi repolarının lisansına tabidir.*
+*Bu belge, [Haftanın Popüler Repoları](https://www.youtube.com/@haftaninpopulerrepolari) kanalındaki trend Short t2026-12-06-3 videosu için hazırlandı: https://www.youtube.com/shorts/CcxtyyzlJJA. Metin lisansı [CC BY 4.0](../LICENSE) (Cunda AI); README'den alınan komut parçaları kendi repolarının lisansına tabidir.*

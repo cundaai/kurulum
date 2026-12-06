@@ -1,6 +1,6 @@
 # Boşuna para ödeme y2026-W49 — Todoist, Mailchimp, Granola, Wispr Flow, Tableau yerine açık kaynak seçenekler
 
-[Haftanın Popüler Repoları](https://www.youtube.com/@haftaninpopulerrepolari) kanalı · video: yakında — 6 Ara 12:30 · *Todoist'e, Mailchimp'e boşuna para ödeme: 5 açık kaynak alternatif*
+[Haftanın Popüler Repoları](https://www.youtube.com/@haftaninpopulerrepolari) kanalı · video: [video](https://www.youtube.com/watch?v=JuD9enENjDk) · *Todoist'e, Mailchimp'e boşuna para ödeme: 5 açık kaynak alternatif*
 
 | # | Repo | Belge | Özet |
 |---|---|---|---|
