@@ -11,7 +11,7 @@ ozet: Android telefonu basit bir HTTP API ile SMS gönderip alan bir SMS gateway
 
 # httpsms — kurulum ve ilk örnek
 
-> **Bu belge, README'nin 17 Kasım 2026 tarihli hâline göre yazıldı; komutlar bu bilgisayarda denenmedi.** Takıldığın yerde önce reponun README'sine ve issues sayfasına bak; eksik ya da yanlış gördüğünde bu depoda issue aç.
+> **Bu belge, README'nin 17 Kasım 2026 tarihli hâline göre yazıldı; hazır hizmetle başlama ve ilk SMS adımları projenin belgelerinden (https://docs.httpsms.com, 7 Aralık 2026) alındı; komutlar bu bilgisayarda denenmedi.** Takıldığın yerde önce reponun README'sine ve issues sayfasına bak; eksik ya da yanlış gördüğünde bu depoda issue aç.
 
 ## Ne işe yarar
 
@@ -31,7 +31,12 @@ httpSMS, Android telefonunu bir SMS gateway olarak kullanmanı sağlayan bir ser
 
 ## Kurulum
 
-Hazır hizmet için kurulum yok: README hızlı başlangıç olarak https://docs.httpsms.com adresini gösteriyor.
+Hazır hizmet için sunucu kurulumu yok: README hızlı başlangıç olarak https://docs.httpsms.com adresini gösteriyor. Projenin belgelerine göre (Getting Started ve Phone API Keys sayfaları):
+
+1. https://httpsms.com üzerinde bir hesap aç.
+2. Android uygulamasını telefona kur: https://github.com/NdoleStudio/httpsms/releases/latest/download/HttpSms.apk
+3. https://httpsms.com/phone-api-keys sayfasında `CREATE API KEY` ile bir telefon API anahtarı oluştur, `VIEW` ile aç; anahtarla birlikte çıkan QR kodunu uygulamayla okutup oturum aç.
+4. Programından yapacağın API istekleri için hesap ayarlarındaki API anahtarını kullan: https://httpsms.com/settings (telefon API anahtarı yalnız Android uygulamasında çalışır).
 
 Docker ile kendi sunucunda (README'nin "Self Host Setup - Docker" adımları):
 
@@ -66,6 +71,23 @@ docker compose up --build
 
 ## İlk çalıştırma
 
+İlk SMS (projenin belgelerindeki örnek: https://docs.httpsms.com/introduction/getting-started; anahtar yer tutucuyla):
+
+```bash
+curl --location --request POST 'https://api.httpsms.com/v1/messages/send' \
+--header 'x-api-key: <API_ANAHTARI>' \
+--header 'Content-Type: application/json' \
+--data-raw '{
+    "from": "+18005550199",
+    "to": "+18005550100",
+    "content": "This is a sample text message"
+}'
+```
+
+`from` uygulamanın kurulu olduğu telefonun numarası, `to` alıcı; örnek numaraların yerine kendi numaralarını ülke koduyla yaz (ilk denemede alıcı olarak kendi numaranı). İstek gelince telefon bir bildirim alır ve mesajı SMS olarak yollar. Kendi sunucunda `https://api.httpsms.com` yerine kendi API adresin gelir (README: http://localhost:8000).
+
+Kendi sunucunda, ilk SMS'ten önce:
+
 1. Olayları işleyen "system user"ı veritabanındaki `users` tablosuna elle ekle; `id` ve `api_key` değerleri `api/.env` içindeki `EVENTS_QUEUE_USER_ID` ve `EVENTS_QUEUE_USER_API_KEY` ile aynı olmalı (README'deki SQL):
 
 ```SQL
@@ -74,12 +96,15 @@ INSERT INTO users (id, api_key, email ) VALUES ('your-system-user-id', 'your-sys
 
 2. Bu iki değeri değiştirdikten sonra API container'ını yeniden başlat (README "IMPORTANT" notu).
 3. Android uygulamasını derlemeden önce `android/app` klasöründeki `google-services.json` dosyasını Firebase'den aldığınla değiştir, sonra Android Studio'da derle ve telefona kur.
-4. Web arayüzünde oturum açıp telefonu bağla, ardından API ile ilk SMS'i gönder. API çağrısının ayrıntısı README'de değil, https://docs.httpsms.com belgelerinde.
+4. Web arayüzünde oturum açıp telefonu bağla, ardından yukarıdaki istekle ilk SMS'i gönder.
 
 ## Sık takılınan yerler
 
 - Firebase Email/Password oturum açmada bilinen bir hata oturum açmayı engelliyor; README'nin önerdiği geçici çözüm Firebase konsolunda "email enumeration protection"ı kapatmak.
 - `EVENTS_QUEUE_USER_API_KEY` ve `EVENTS_QUEUE_USER_ID` ilk kurulumda boş kalabilir; system user oluşturulunca doldurulur (README).
+- İki ayrı anahtar var: telefon API anahtarı yalnız Android uygulamasında çalışır; programından yaptığın API istekleri hesap ayarlarındaki anahtarla gider (projenin belgeleri, Phone API Keys).
+- Kendi sunucunda da yeni hesap ücretsiz planla açılır ve aynı aylık mesaj sınırı uygulanır (kod: `api/pkg/entities/user.go`, `api/pkg/repositories/gorm_user_repository.go`). Geliştiricinin önerisi (issue #408): veritabanındaki `users` tablosunda kullanıcının `subscription_name` alanını daha yüksek bir plana çevirmek (örnek verdiği plan: `100k-monthly`).
+- Telefon bildirimi zamanında alamazsa mesaj gönderilemeyebilir; mesaja geçerlilik süresi verirsen süre dolunca haber alırsın (README, "Message Expiration").
 
 ## Bağlantılar
 
