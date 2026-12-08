@@ -101,4 +101,4 @@ AI agent ile kullanmak: README, Gopeed'in MCP endpoint'ine bağlanan bir agent'a
 
 ---
 
-*Bu belge, [Haftanın Popüler Repoları](https://www.youtube.com/@haftaninpopulerrepolari) kanalındaki trend Short t2026-12-07-8 videosu için hazırlandı (yakında — 7 Ara 19:00). Metin lisansı [CC BY 4.0](../LICENSE) (Cunda AI); README'den alınan komut parçaları kendi repolarının lisansına tabidir.*
+*Bu belge, [Haftanın Popüler Repoları](https://www.youtube.com/@haftaninpopulerrepolari) kanalındaki trend Short t2026-12-07-8 videosu için hazırlandı: https://www.youtube.com/shorts/gSyEPSG2elQ. Metin lisansı [CC BY 4.0](../LICENSE) (Cunda AI); README'den alınan komut parçaları kendi repolarının lisansına tabidir.*
