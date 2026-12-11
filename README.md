@@ -11,6 +11,23 @@
 
 ## Bölüme göre
 
+### 2026-W50-3 — 9–11 Aralık 2026 (Cuma bölümü) · yakında — 11 Ara 12:30 · [bölüm sayfası](bolumler/2026-W50-3.md)
+
+*GitHub'dan İlginç ve İşe Yarar 10 Repo \| 9–11 Aralık 2026*
+
+| # | Repo | Belge | Özet |
+|---|---|---|---|
+| 1 | [ethanplusai/sellbird](https://github.com/ethanplusai/sellbird) | [kurulum](repolar/ethanplusai--sellbird.md) | Sana uygun şirketleri ve karar veren kişiyi bulan, kişiye özel tanıtım e-postası yazıp onayınla gönderen, kendi bilgisayarında çalışan açık kaynak satış aracı. |
+| 2 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | [kurulum](repolar/koala73--worldmonitor.md) | Dünyadaki haberleri, çatışmaları, deniz ve hava trafiğini, piyasaları tek haritada canlı gösteren açık kaynak izleme panosu. |
+| 3 | [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) | [kurulum](repolar/forcedotcom--sf-skills.md) | Coding agent'ına Salesforce geliştirmeyi öğreten, Salesforce'un kendi hazırladığı skill ve plugin kitaplığı. |
+| 4 | [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | [kurulum](repolar/graphify-labs--graphify.md) | Projendeki kodu ve belgeleri, coding agent'ının sorgulayabildiği bir bilgi haritasına çeviren skill. |
+| 5 | [ahmedkhaleel2004/gitdiagram](https://github.com/ahmedkhaleel2004/gitdiagram) | [kurulum](repolar/ahmedkhaleel2004--gitdiagram.md) | Bir GitHub reposunun mimarisini etkileşimli diyagrama ve yaklaşık bir dakikalık sesli videoya çeviren araç. |
+| 6 | [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | [kurulum](repolar/shubhamsaboo--awesome-llm-apps.md) | Klonlayıp çalıştırabileceğin 100'den fazla hazır yapay zekâ agent'ı, agent skill'i ve RAG uygulaması. |
+| 7 | [bookorbit/bookorbit](https://github.com/bookorbit/bookorbit) | [kurulum](repolar/bookorbit--bookorbit.md) | E-kitap, PDF, çizgi roman ve sesli kitaplarını kendi sunucunda toplayan, kaldığın yeri bütün cihazlarda eşitleyen okuma platformu. |
+| 8 | [google/artemis](https://github.com/google/artemis) | [kurulum](repolar/google--artemis.md) | Yapay zekânın gerçek bir Android telefonu düz cümleyle verilen komutla kullanmasını sağlayan Google aracı. |
+| 9 | [majidmanzarpour/threejs-game-skills](https://github.com/majidmanzarpour/threejs-game-skills) | [kurulum](repolar/majidmanzarpour--threejs-game-skills.md) | Coding agent'ına tarayıcıda oynanan üç boyutlu oyun yapmayı öğreten on skill'lik paket. |
+| 10 | [bex-co/bex](https://github.com/bex-co/bex) | [kurulum](repolar/bex-co--bex.md) | Render'ın açık kaynak karşılığı: Git'e gönderdiğin uygulamayı kendi sunucularında derleyip yayına alan platform. |
+
 ### Trend Short t2026-12-10-5 — hindsightai/hindsight · [video](https://www.youtube.com/shorts/vP9cQ6sxrEI) · [kurulum](repolar/hindsightai--hindsight.md)
 
 *hindsight Nedir? Agent'lara zamanla öğrenen bir hafıza verir*
