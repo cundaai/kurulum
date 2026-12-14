@@ -1,6 +1,6 @@
 # Boşuna para ödeme y2026-W50 — Intercom, Plex, Resend, CleanShot, Tuple yerine açık kaynak seçenekler
 
-[Haftanın Popüler Repoları](https://www.youtube.com/@haftaninpopulerrepolari) kanalı · video: yakında — 13 Ara 12:30 · *Intercom'a, Plex'e boşuna para ödeme: 5 açık kaynak alternatif*
+[Haftanın Popüler Repoları](https://www.youtube.com/@haftaninpopulerrepolari) kanalı · video: [video](https://www.youtube.com/watch?v=EszXvfE0qZk) · *Intercom'a, Plex'e boşuna para ödeme: 5 açık kaynak alternatif*
 
 | # | Repo | Belge | Özet |
 |---|---|---|---|
