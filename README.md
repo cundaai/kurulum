@@ -11,6 +11,103 @@
 
 ## Bölüme göre
 
+### Trend Short t2026-12-14-10 — VectifyAI/PageIndex · [video](https://www.youtube.com/shorts/YrwOyRPHJ_0) · [kurulum](repolar/vectifyai--pageindex.md)
+
+*PageIndex Nedir? Vektör veritabanı olmadan belgede doğru sayfayı bulur*
+
+| # | Repo | Belge | Özet |
+|---|---|---|---|
+| 1 | [VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex) | [kurulum](repolar/vectifyai--pageindex.md) | Vektör veritabanı ve parçalama kullanmadan belgeden içindekiler benzeri bir ağaç çıkarıp LLM'e soruyu cevaplayan sayfaları buldurtan, akıl yürütmeye dayalı RAG kütüphanesi. |
+
+### Trend Short t2026-12-14-9 — GeorgeXie2333/usque-app · [video](https://www.youtube.com/shorts/jKnp3UiUJBk) · [kurulum](repolar/georgexie2333--usque-app.md)
+
+*usque-app Nedir? WARP'ı VPN ya da proxy olarak her cihazda kullan*
+
+| # | Repo | Belge | Özet |
+|---|---|---|---|
+| 1 | [GeorgeXie2333/usque-app](https://github.com/GeorgeXie2333/usque-app) | [kurulum](repolar/georgexie2333--usque-app.md) | Cloudflare WARP servisiyle uyumlu, Windows, macOS, Linux ve Android'de sistem VPN'i, SOCKS5 ve HTTP proxy sunan, resmî olmayan bağımsız MASQUE istemcisi. |
+
+### Trend Short t2026-12-14-8 — tashfeenahmed/freellmapi · [video](https://www.youtube.com/shorts/K18oq8HMCdE) · [kurulum](repolar/tashfeenahmed--freellmapi.md)
+
+*freellmapi Nedir? Ücretsiz LLM kotalarını tek endpoint'te toplar*
+
+| # | Repo | Belge | Özet |
+|---|---|---|---|
+| 1 | [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | [kurulum](repolar/tashfeenahmed--freellmapi.md) | Onlarca sağlayıcının ücretsiz LLM kotalarını tek bir OpenAI uyumlu /v1 endpoint arkasında toplayan, sınıra takılan sağlayıcıdan sıradakine geçen kişisel deneme aracı. |
+
+### Trend Short t2026-12-14-7 — spin311/epic-free-games-claim · [video](https://www.youtube.com/shorts/Uj_VFng3QqA) · [kurulum](repolar/spin311--epic-free-games-claim.md)
+
+*epic-free-games-claim Nedir? Mağazalardaki ücretsiz oyunları hesabına ekler*
+
+| # | Repo | Belge | Özet |
+|---|---|---|---|
+| 1 | [spin311/epic-free-games-claim](https://github.com/spin311/epic-free-games-claim) | [kurulum](repolar/spin311--epic-free-games-claim.md) | Epic Games Store, Steam, GOG, IndieGala ve Prime Gaming'deki ücretsiz oyunları belirlediğin aralıklarla bulup oturum açtığın hesaplara ekleyen Chrome ve Firefox uzantısı. |
+
+### Trend Short t2026-12-14-6 — Ray-lea/Argus · [video](https://www.youtube.com/shorts/p2QN2rl5x-k) · [kurulum](repolar/ray-lea--argus.md)
+
+*Argus Nedir? Windows için hızlı ve ayrıntılı görev yöneticisi*
+
+| # | Repo | Belge | Özet |
+|---|---|---|---|
+| 1 | [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | [kurulum](repolar/ray-lea--argus.md) | Rust ve GPUI Kit ile yazılmış, işlemleri, performans geçmişini, dosya kilitlerini ve bağlantıları gösteren hızlı ve modern bir Windows görev yöneticisi. |
+
+### Trend Short t2026-12-14-5 — heygen-com/hyperframes · [video](https://www.youtube.com/shorts/bP6H7isHUS4) · [kurulum](repolar/heygen-com--hyperframes.md)
+
+*hyperframes Nedir? HTML ile yazılan sahneleri MP4 videoya çevirir*
+
+| # | Repo | Belge | Özet |
+|---|---|---|---|
+| 1 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | [kurulum](repolar/heygen-com--hyperframes.md) | HTML, CSS, JavaScript ve medyayla yazılan sahneleri MP4 videoya çeviren, kendi çekimini düzenleyen ve coding agent'larla video ürettiren HeyGen'in açık kaynak video editörü. |
+
+### Trend Short t2026-12-14-4 — wrong-nebula/sculta · [video](https://www.youtube.com/shorts/OyufYyBHBkQ) · [kurulum](repolar/wrong-nebula--sculta.md)
+
+*sculta Nedir? Agent'lara Blender'sız 3D modelleme yaptırır*
+
+| # | Repo | Belge | Özet |
+|---|---|---|---|
+| 1 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | [kurulum](repolar/wrong-nebula--sculta.md) | AI agent'ların headless Blender yerine kullanabileceği, CLI, WASM ve MCP sunucusu olarak çalışan küçük, saf Rust 3D modelleme motoru. |
+
+### 2026-W50 — 7–13 Aralık 2026 · [video](https://www.youtube.com/watch?v=uBaBwABImDU) · [bölüm sayfası](bolumler/2026-W50.md)
+
+*GitHub'dan İlginç ve İşe Yarar 10 Repo \| 7–13 Aralık 2026*
+
+| # | Repo | Belge | Özet |
+|---|---|---|---|
+| 1 | [garrytan/gstack](https://github.com/garrytan/gstack) | [kurulum](repolar/garrytan--gstack.md) | Claude Code, Codex CLI ve başka coding agent'lara inceleme, tarayıcıda test, tehlikeli komut koruması ve kanıtlı pull request açan slash komutları ekleyen skill paketi. |
+| 2 | [trycua/cua](https://github.com/trycua/cua) | [kurulum](repolar/trycua--cua.md) | Agent'lara tam masaüstü veren Cua Spaces uygulamasını, masaüstü uygulamalarını süren Cua Driver'ı, Lume sanal makinelerini ve sandbox SDK'sını bir arada sunan computer-use araç seti. |
+| 3 | [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes) | [kurulum](repolar/dmtrkovalenko--fframes.md) | Videoları Rust koduyla tanımlayıp hızlıca render eden, AI agent'la birlikte çalışmak için tasarlanmış framework. |
+| 4 | [ollama/ollama](https://github.com/ollama/ollama) | [kurulum](repolar/ollama--ollama.md) | Açık modelleri (Gemma, Qwen, DeepSeek, gpt-oss…) kendi bilgisayarında ya da bulutta tek komutla çalıştıran, REST API ve coding agent bağlantıları sunan araç. |
+| 5 | [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills) | [kurulum](repolar/kkkkhazix--khazix-skills.md) | Claude Code, Codex ve Agent Skills standardını destekleyen 40'tan fazla agent için yedi skill'lik açık kaynak paket: çok modelli iş birliği, hedef yazma, disk temizliği, proje belgelerini toparlama ve araştırma raporu. |
+| 6 | [laravel/rust](https://github.com/laravel/rust) | [kurulum](repolar/laravel--rust.md) | Laravel'in Rust ile yazılmış, beta aşamasındaki full-stack web framework'ünün yeni uygulama şablonu. |
+| 7 | [serhii-londar/open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps) | [kurulum](repolar/serhii-londar--open-source-mac-os-apps.md) | macOS için açık kaynak uygulamaları kategorilere ayırarak toplayan, 1.400'den fazla uygulamalık "awesome" liste. |
+| 8 | [InukaAsith/TwinDesk](https://github.com/InukaAsith/TwinDesk) | [kurulum](repolar/inukaasith--twindesk.md) | Mac, Windows, Linux bilgisayarlarını ve telefonu tek masa gibi çalıştıran; fare, klavye, ekran, dosya, pano ve aramaları hesapsız ve bulutsuz paylaştıran açık kaynak uygulama. |
+| 9 | [Wan-Video/Wan2.2](https://github.com/Wan-Video/Wan2.2) | [kurulum](repolar/wan-video--wan2.2.md) | Metinden, görselden ve sesten video üreten açık ağırlıklı Wan2.2 video modellerinin çıkarım kodu; büyük GPU ister. |
+| 10 | [syncthing/syncthing](https://github.com/syncthing/syncthing) | [kurulum](repolar/syncthing--syncthing.md) | Dosyaları iki ya da daha çok bilgisayar arasında bulut olmadan, sürekli ve şifreli eşitleyen açık kaynak program. |
+
+### Trend Short t2026-12-14-3 — ManimCommunity/manim · [video](https://www.youtube.com/shorts/pf_CnfJ7XHw) · [kurulum](repolar/manimcommunity--manim.md)
+
+*manim Nedir? Matematik animasyonlarını Python koduyla üretir*
+
+| # | Repo | Belge | Özet |
+|---|---|---|---|
+| 1 | [ManimCommunity/manim](https://github.com/ManimCommunity/manim) | [kurulum](repolar/manimcommunity--manim.md) | Matematik anlatan videoların animasyonlarını Python koduyla, kesin ve tekrarlanabilir biçimde üreten, topluluğun geliştirdiği framework. |
+
+### Trend Short t2026-12-14-2 — lumtekvn/lumreels · [video](https://www.youtube.com/shorts/JkL5IktG0yo) · [kurulum](repolar/lumtekvn--lumreels.md)
+
+*lumreels Nedir? Metni stil seçerek dikey videoya çevirir*
+
+| # | Repo | Belge | Özet |
+|---|---|---|---|
+| 1 | [lumtekvn/lumreels](https://github.com/lumtekvn/lumreels) | [kurulum](repolar/lumtekvn--lumreels.md) | Bir metni yüzlerce görsel stilden birinde, sahneleri yapay zekâya kodlatarak müzikli ve seslendirmeli 9:16 dikey MP4 videoya çeviren açık kaynak araç. |
+
+### Trend Short t2026-12-14-1 — nextcloud/server · [video](https://www.youtube.com/shorts/2_doaNYnkLw) · [kurulum](repolar/nextcloud--server.md)
+
+*server Nedir? Dosya, takvim ve rehberini kendi sunucunda tut*
+
+| # | Repo | Belge | Özet |
+|---|---|---|---|
+| 1 | [nextcloud/server](https://github.com/nextcloud/server) | [kurulum](repolar/nextcloud--server.md) | Dosyalarını, rehberini ve takvimini kendi seçtiğin sunucuda tutup cihazlar arasında eşitleyen ve paylaşan açık kaynak bulut sunucusu. |
+
 ### Trend Short t2026-12-13-7 — weave-os/router · [video](https://www.youtube.com/shorts/juS-jQ0-3Dc) · [kurulum](repolar/weave-os--router.md)
 
 *router Nedir? Her isteği uygun modele yönlendiren proxy*
@@ -1056,6 +1153,7 @@
 | [bradautomates/claude-video](https://github.com/bradautomates/claude-video) | [kurulum](repolar/bradautomates--claude-video.md) | Claude Code ve Codex'e video izletir: URL ya da dosyadan zaman damgalı kareler ve transkript çıkaran /watch skill'i. | Günün Reposu g05 · [video](https://www.youtube.com/watch?v=3Am4HNJmWA0) |
 | [browser-use/browser-use](https://github.com/browser-use/browser-use) | [kurulum](repolar/browser-use--browser-use.md) | Yazdığın görevi gerçek bir tarayıcıda yapan açık kaynak yapay zekâ agent'ı. | trend Short t2026-12-11-4 · [video](https://www.youtube.com/shorts/AiVxIIP1h6o) |
 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | [kurulum](repolar/cathrynlavery--diagram-design.md) | Coding agent'ına, markanın renk ve yazı tipleriyle tek dosyalık HTML + SVG diyagramlar çizdiren agent skill. | trend Short t2026-11-23-2 · [video](https://www.youtube.com/shorts/sdmSNREjIvM) |
+| [chapar-rest/chapar](https://github.com/chapar-rest/chapar) | [kurulum](repolar/chapar-rest--chapar.md) | REST, gRPC, WebSocket ve GraphQL için Go ile yazılmış, hesap ve bulut gerektirmeyen yerel API istemcisi. | trend Short t2026-12-15-2 · henüz yüklenmedi |
 | [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot) | [kurulum](repolar/chatwoot--chatwoot.md) | Intercom ve Zendesk'e açık kaynak alternatif: canlı sohbet, e-posta ve WhatsApp'ı tek gelen kutusunda toplayan destek masası. | Günün Reposu g06 · [video](https://www.youtube.com/watch?v=mr15xc16DgQ) |
 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | [kurulum](repolar/chromedevtools--chrome-devtools-mcp.md) | Coding agent'ının canlı bir Chrome tarayıcısını yönetip incelemesini sağlayan, Chrome DevTools'u MCP sunucusu ve CLI olarak sunan araç. | [2026-W47 bölümü](bolumler/2026-W47.md) |
 | [clipy-recorder/clipy](https://github.com/clipy-recorder/clipy) | [kurulum](repolar/clipy-recorder--clipy.md) | AI agent'larına video izleten ve ekranını gösteren, kayıtları agent'ın okuyabileceği AREC dosyasına çeviren açık kaynak ekran kaydedici. | trend Short t2026-12-02-1 · [video](https://www.youtube.com/shorts/RQ7PIq7G6gs) |
@@ -1096,7 +1194,7 @@
 | [gastownhall/beads](https://github.com/gastownhall/beads) | [kurulum](repolar/gastownhall--beads.md) | Coding agent'lara Markdown planlar yerine bağımlılıkları bilen, Dolt tabanlı kalıcı bir görev ve hafıza grafiği veren CLI aracı (bd). | [2026-W49-3 bölümü](bolumler/2026-W49-3.md) |
 | [gelenmedya/rustyfiles](https://github.com/gelenmedya/rustyfiles) | [kurulum](repolar/gelenmedya--rustyfiles.md) | Windows ve macOS için Rust ile yazılmış, yavaş diskte bile donmayan; sekmeli, çift panelli, arşivleri klasör gibi açan hızlı dosya yöneticisi. | trend Short t2026-12-07-1 · [video](https://www.youtube.com/shorts/SWOYMhfbeXo) |
 | [genspark-ai/genoffice](https://github.com/genspark-ai/genoffice) | [kurulum](repolar/genspark-ai--genoffice.md) | Word, Excel, PowerPoint ve PDF dosyalarını yapay zekâyla düzenleyen ücretsiz, açık kaynak ofis programı. | trend Short t2026-12-11-5 · [video](https://www.youtube.com/shorts/QjCHQ2L6L9E) |
-| [GeorgeXie2333/usque-app](https://github.com/GeorgeXie2333/usque-app) | [kurulum](repolar/georgexie2333--usque-app.md) | Cloudflare WARP servisiyle uyumlu, Windows, macOS, Linux ve Android'de sistem VPN'i, SOCKS5 ve HTTP proxy sunan, resmî olmayan bağımsız MASQUE istemcisi. | trend Short t2026-12-14-9 · henüz yüklenmedi |
+| [GeorgeXie2333/usque-app](https://github.com/GeorgeXie2333/usque-app) | [kurulum](repolar/georgexie2333--usque-app.md) | Cloudflare WARP servisiyle uyumlu, Windows, macOS, Linux ve Android'de sistem VPN'i, SOCKS5 ve HTTP proxy sunan, resmî olmayan bağımsız MASQUE istemcisi. | trend Short t2026-12-14-9 · [video](https://www.youtube.com/shorts/jKnp3UiUJBk) |
 | [getarcaneapp/arcane](https://github.com/getarcaneapp/arcane) | [kurulum](repolar/getarcaneapp--arcane.md) | Docker container'larını, image'larını ve Compose projelerini tarayıcıdan yöneten, kendi sunucuna kurduğun açık kaynak web arayüzü. | [2026-W48-3 bölümü](bolumler/2026-W48-3.md) |
 | [gethopp/hopp](https://github.com/gethopp/hopp) | [kurulum](repolar/gethopp--hopp.md) | Geliştiriciler için açık kaynak ekran paylaşımı ve uzaktan pair programming uygulaması; backend'i kendi sunucunda da çalışır. | trend Short t2026-12-10-1 · [video](https://www.youtube.com/shorts/9rEbIHiw3D0) |
 | [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | [kurulum](repolar/ggml-org--llama.cpp.md) | LLM'leri az kurulumla, geniş bir donanım yelpazesinde yerelde ya da bulutta çalıştıran C/C++ inference motoru; komut satırı ve OpenAI uyumlu server içerir. | trend Short t2026-12-06-10 · [video](https://www.youtube.com/shorts/BDsGHIDMNTU) |
@@ -1117,7 +1215,7 @@
 | [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | [kurulum](repolar/harry0703--moneyprinterturbo.md) | Bir konu ya da anahtar kelimeden senaryo, seslendirme, görüntü, altyazı ve müzikle hazır kısa video üreten açık kaynak araç. | [2026-W46 bölümü](bolumler/2026-W46.md) |
 | [haziqahmedqasmi/PeakCut](https://github.com/haziqahmedqasmi/PeakCut) | [kurulum](repolar/haziqahmedqasmi--peakcut.md) | Uzun videoları ve canlı yayınları kendi yapay zekâ anahtarınla altyazılı 9:16 dikey kliplere çeviren, kendi bilgisayarında çalışan açık kaynak araç. | trend Short t2026-12-10-4 · [video](https://www.youtube.com/shorts/_AogH1VG_wc) |
 | [helm/helm](https://github.com/helm/helm) | [kurulum](repolar/helm--helm.md) | Kubernetes uygulamalarını chart adı verilen hazır paketlerle kuran, güncelleyen ve yöneten Kubernetes paket yöneticisi. | [2026-W50-2 bölümü](bolumler/2026-W50-2.md) |
-| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | [kurulum](repolar/heygen-com--hyperframes.md) | HTML, CSS, JavaScript ve medyayla yazılan sahneleri MP4 videoya çeviren, kendi çekimini düzenleyen ve coding agent'larla video ürettiren HeyGen'in açık kaynak video editörü. | trend Short t2026-12-14-5 · henüz yüklenmedi |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | [kurulum](repolar/heygen-com--hyperframes.md) | HTML, CSS, JavaScript ve medyayla yazılan sahneleri MP4 videoya çeviren, kendi çekimini düzenleyen ve coding agent'larla video ürettiren HeyGen'in açık kaynak video editörü. | trend Short t2026-12-14-5 · [video](https://www.youtube.com/shorts/bP6H7isHUS4) |
 | [hieunc229/mailflare](https://github.com/hieunc229/mailflare) | [kurulum](repolar/hieunc229--mailflare.md) | Kendi alan adınla e-posta, takvim, randevu, Drive ve AI agent'ları sunan, Cloudflare'de ya da tek Docker container'ında kendin barındırdığın Google Workspace alternatifi. | [2026-W48-3 bölümü](bolumler/2026-W48-3.md) |
 | [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | [kurulum](repolar/hindsightai--hindsight.md) | Yapay zekâ agent'larına yalnız sohbet geçmişini değil zamanla öğrenmeyi sağlayan, kendi sunucunda çalışan hafıza sistemi. | trend Short t2026-12-10-5 · [video](https://www.youtube.com/shorts/vP9cQ6sxrEI) |
 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | [kurulum](repolar/hkuds--cli-anything.md) | Herhangi bir yazılımı agent'ların kullanabileceği bir CLI'a çeviren plugin ve hazır CLI'ları kuran CLI-Hub paket yöneticisi. | [2026-W48-2 bölümü](bolumler/2026-W48-2.md) |
@@ -1148,11 +1246,11 @@
 | [localsend/localsend](https://github.com/localsend/localsend) | [kurulum](repolar/localsend--localsend.md) | Aynı yerel ağdaki cihazlar arasında internet ve sunucu olmadan dosya ve mesaj paylaşan açık kaynak AirDrop alternatifi. | Günün Reposu g02 · [video](https://www.youtube.com/watch?v=1IylBcEQ17w) |
 | [louis-e/arnis](https://github.com/louis-e/arnis) | [kurulum](repolar/louis-e--arnis.md) | Haritada seçtiğin gerçek bir bölgeyi OpenStreetMap ve yükseklik verisinden Minecraft, Luanti ya da Hytale dünyasına çeviren açık kaynak masaüstü uygulaması. | [2026-W49-2 bölümü](bolumler/2026-W49-2.md) |
 | [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) | [kurulum](repolar/louislam--uptime-kuma.md) | Sitelerini, sunucularını ve servislerini kendi sunucunda izleyip kesintide Telegram, Slack, e-posta gibi 90'dan fazla kanaldan haber veren, durum sayfası da sunan izleme aracı. | [2026-W48 bölümü](bolumler/2026-W48.md) |
-| [lumtekvn/lumreels](https://github.com/lumtekvn/lumreels) | [kurulum](repolar/lumtekvn--lumreels.md) | Bir metni yüzlerce görsel stilden birinde, sahneleri yapay zekâya kodlatarak müzikli ve seslendirmeli 9:16 dikey MP4 videoya çeviren açık kaynak araç. | trend Short t2026-12-14-2 · henüz yüklenmedi |
+| [lumtekvn/lumreels](https://github.com/lumtekvn/lumreels) | [kurulum](repolar/lumtekvn--lumreels.md) | Bir metni yüzlerce görsel stilden birinde, sahneleri yapay zekâya kodlatarak müzikli ve seslendirmeli 9:16 dikey MP4 videoya çeviren açık kaynak araç. | trend Short t2026-12-14-2 · [video](https://www.youtube.com/shorts/JkL5IktG0yo) |
 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | [kurulum](repolar/magnitudedev--magnitude.md) | Büyük açık modelleri GPU, RAM ve SSD'ye bölerek sıradan Mac ve PC'lerde yerelde çalıştıran, agent'lara tek tıkla bağlanan açık kaynak inference motoru. | [2026-W50-2 bölümü](bolumler/2026-W50-2.md) |
 | [majidmanzarpour/threejs-game-skills](https://github.com/majidmanzarpour/threejs-game-skills) | [kurulum](repolar/majidmanzarpour--threejs-game-skills.md) | Coding agent'ına tarayıcıda oynanan üç boyutlu oyun yapmayı öğreten on skill'lik paket. | [2026-W50-3 bölümü](bolumler/2026-W50-3.md) |
 | [malisper/pgrust](https://github.com/malisper/pgrust) | [kurulum](repolar/malisper--pgrust.md) | Rust ile yeniden yazılmış, Postgres 18 ile wire ve SQL uyumlu, Postgres verisi üzerinde hızlı analiz için tasarlanmış veritabanı. | trend Short t2026-11-30-3 · [video](https://www.youtube.com/shorts/tEYhwQNy_5A) |
-| [ManimCommunity/manim](https://github.com/ManimCommunity/manim) | [kurulum](repolar/manimcommunity--manim.md) | Matematik anlatan videoların animasyonlarını Python koduyla, kesin ve tekrarlanabilir biçimde üreten, topluluğun geliştirdiği framework. | trend Short t2026-12-14-3 · henüz yüklenmedi |
+| [ManimCommunity/manim](https://github.com/ManimCommunity/manim) | [kurulum](repolar/manimcommunity--manim.md) | Matematik anlatan videoların animasyonlarını Python koduyla, kesin ve tekrarlanabilir biçimde üreten, topluluğun geliştirdiği framework. | trend Short t2026-12-14-3 · [video](https://www.youtube.com/shorts/pf_CnfJ7XHw) |
 | [marclou/mailcheap](https://github.com/marclou/mailcheap) | [kurulum](repolar/marclou--mailcheap.md) | Bülten yazıp listene gönderen ve web'de yayımlayan, kendi sunucuna kurup kendi Amazon SES ya da PostShiba hesabınla çalıştırabildiğin açık kaynak bülten uygulaması. | trend Short t2026-11-26-1 · [video](https://www.youtube.com/shorts/2ZupLXdnIhk) |
 | [mattpocock/skills](https://github.com/mattpocock/skills) | [kurulum](repolar/mattpocock--skills.md) | Matt Pocock'un Claude Code, Codex ve benzeri coding agent'lar için günlük mühendislik skill paketi (grill-me, tdd, triage). | [2026-W45 bölümü](bolumler/2026-W45.md) |
 | [meta/astryx](https://github.com/meta/astryx) | [kurulum](repolar/meta--astryx.md) | Meta'nın React 19 ve StyleX üzerine kurulu, 150'den fazla bileşen, tema ve CLI ile gelen, agent'lara hazır açık kaynak design system'ı. | trend Short t2026-11-12-1 · [video](https://www.youtube.com/shorts/UuXvMFLqKHI) |
@@ -1165,7 +1263,7 @@
 | [n8n-io/nod](https://github.com/n8n-io/nod) | [kurulum](repolar/n8n-io--nod.md) | n8n ekibinin, kendi bilgisayarı ve tarayıcısı olan, faturaları kovalayıp toplantı notu hazırlayan ve iş yapmadan önce onay soran açık kaynak kişisel agent'ı. | [2026-W48 bölümü](bolumler/2026-W48.md) |
 | [nats-io/nats-server](https://github.com/nats-io/nats-server) | [kurulum](repolar/nats-io--nats-server.md) | Servisler, cihazlar ve uygulamalar arasında hızlı ve güvenli mesajlaşma sağlayan CNCF projesi NATS'in Go ile yazılmış sunucusu. | [2026-W49-3 bölümü](bolumler/2026-W49-3.md) |
 | [NdoleStudio/httpsms](https://github.com/NdoleStudio/httpsms) | [kurulum](repolar/ndolestudio--httpsms.md) | Android telefonu basit bir HTTP API ile SMS gönderip alan bir SMS gateway'e çeviren açık kaynak servis. | trend Short t2026-12-06-3 · [video](https://www.youtube.com/shorts/CcxtyyzlJJA) |
-| [nextcloud/server](https://github.com/nextcloud/server) | [kurulum](repolar/nextcloud--server.md) | Dosyalarını, rehberini ve takvimini kendi seçtiğin sunucuda tutup cihazlar arasında eşitleyen ve paylaşan açık kaynak bulut sunucusu. | trend Short t2026-12-14-1 · henüz yüklenmedi |
+| [nextcloud/server](https://github.com/nextcloud/server) | [kurulum](repolar/nextcloud--server.md) | Dosyalarını, rehberini ve takvimini kendi seçtiğin sunucuda tutup cihazlar arasında eşitleyen ve paylaşan açık kaynak bulut sunucusu. | trend Short t2026-12-14-1 · [video](https://www.youtube.com/shorts/2_doaNYnkLw) |
 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | [kurulum](repolar/nextlevelbuilder--ui-ux-pro-max-skill.md) | Claude Code, Cursor, Codex gibi coding agent'lara projeye uygun bir design system çıkarıp arayüzü buna göre yazdıran açık kaynak UI/UX skill'i. | trend Short t2026-12-07-5 · [video](https://www.youtube.com/shorts/zbjC26MZLYY) |
 | [nexu-io/opengame](https://github.com/nexu-io/opengame) | [kurulum](repolar/nexu-io--opengame.md) | Claude Code, Codex, Gemini CLI gibi coding agent'lara MCP ve skill üzerinden oyun yaptıran, 25 hazır oyun şablonu içeren açık kaynak oyun stüdyosu. | trend Short t2026-11-29-1 · [video](https://www.youtube.com/shorts/7YOjLiiN6Dk) |
 | [nginx/nginx](https://github.com/nginx/nginx) | [kurulum](repolar/nginx--nginx.md) | Web server, reverse proxy, load balancer, API gateway ve content cache olarak çalışan açık kaynak NGINX'in resmî kaynak kod reposu. | [2026-W48-2 bölümü](bolumler/2026-W48-2.md) |
@@ -1194,7 +1292,7 @@
 | [QwinkleTee/fastsh](https://github.com/QwinkleTee/fastsh) | [kurulum](repolar/qwinkletee--fastsh.md) | Windows'ta yapay zekâ agent'larının komutlarını her seferinde yeni shell açmadan çalıştıran tek dosyalık program. | trend Short t2026-12-11-2 · [video](https://www.youtube.com/shorts/gDKCDlbPpIs) |
 | [rancher/rancher](https://github.com/rancher/rancher) | [kurulum](repolar/rancher--rancher.md) | Container'ları production'da çalıştıran ekipler için Kubernetes'i her ortamda çalıştırmayı kolaylaştıran açık kaynak container yönetim platformu. | trend Short t2026-12-09-10 · [video](https://www.youtube.com/shorts/gVAL6-hWbzM) |
 | [ranxianglei/billion-context](https://github.com/ranxianglei/billion-context) | [kurulum](repolar/ranxianglei--billion-context.md) | Coding agent ile model API'si arasına giren, konuşma geçmişini özetleyerek sıkıştıran ve günlerce süren tek oturuma izin veren proxy. | Günün Reposu g07 · [video](https://www.youtube.com/watch?v=ORr4Kmvx4dQ) |
-| [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | [kurulum](repolar/ray-lea--argus.md) | Rust ve GPUI Kit ile yazılmış, işlemleri, performans geçmişini, dosya kilitlerini ve bağlantıları gösteren hızlı ve modern bir Windows görev yöneticisi. | trend Short t2026-12-14-6 · henüz yüklenmedi |
+| [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | [kurulum](repolar/ray-lea--argus.md) | Rust ve GPUI Kit ile yazılmış, işlemleri, performans geçmişini, dosya kilitlerini ve bağlantıları gösteren hızlı ve modern bir Windows görev yöneticisi. | trend Short t2026-12-14-6 · [video](https://www.youtube.com/shorts/p2QN2rl5x-k) |
 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | [kurulum](repolar/rindig--icm-architect.md) | Bir süreci, fikri ya da mevcut bir klasörü, agent'ların numaralı klasörler ve markdown dosyalarıyla yürüttüğü bir ICM çalışma alanına dönüştüren agent skill'i. | [2026-W49 bölümü](bolumler/2026-W49.md) |
 | [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) | [kurulum](repolar/rohitg00--ai-engineering-from-scratch.md) | Yapay zekâ mühendisliğini 20 aşama ve 542 derste, her konunun küçük sürümünü sıfırdan kod yazarak öğreten açık kaynak kurs. | trend Short t2026-12-09-5 · [video](https://www.youtube.com/shorts/uF5qKYBN-Oc) |
 | [RoutineMiku/apkstart](https://github.com/RoutineMiku/apkstart) | [kurulum](repolar/routinemiku--apkstart.md) | Windows'ta APK dosyasına çift tıklayınca Android uygulamasını kuran, ayrı pencerede ve kendi masaüstü ikonuyla çalıştıran açık kaynak araç. | trend Short t2026-11-25-1 · [video](https://www.youtube.com/shorts/y95HvnlfryA) |
@@ -1207,15 +1305,16 @@
 | [serhii-londar/open-source-mac-os-apps](https://github.com/serhii-londar/open-source-mac-os-apps) | [kurulum](repolar/serhii-londar--open-source-mac-os-apps.md) | macOS için açık kaynak uygulamaları kategorilere ayırarak toplayan, 1.400'den fazla uygulamalık "awesome" liste. | [2026-W50 bölümü](bolumler/2026-W50.md) |
 | [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) | [kurulum](repolar/sherlock-project--sherlock.md) | Bir kullanıcı adının 400'den fazla sosyal ağda hesabı olup olmadığını komut satırından tarayan açık kaynak OSINT aracı. | [2026-W46 bölümü](bolumler/2026-W46.md) |
 | [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | [kurulum](repolar/shubhamsaboo--awesome-llm-apps.md) | Klonlayıp çalıştırabileceğin 100'den fazla hazır yapay zekâ agent'ı, agent skill'i ve RAG uygulaması. | [2026-W50-3 bölümü](bolumler/2026-W50-3.md) |
-| [spin311/epic-free-games-claim](https://github.com/spin311/epic-free-games-claim) | [kurulum](repolar/spin311--epic-free-games-claim.md) | Epic Games Store, Steam, GOG, IndieGala ve Prime Gaming'deki ücretsiz oyunları belirlediğin aralıklarla bulup oturum açtığın hesaplara ekleyen Chrome ve Firefox uzantısı. | trend Short t2026-12-14-7 · henüz yüklenmedi |
+| [spin311/epic-free-games-claim](https://github.com/spin311/epic-free-games-claim) | [kurulum](repolar/spin311--epic-free-games-claim.md) | Epic Games Store, Steam, GOG, IndieGala ve Prime Gaming'deki ücretsiz oyunları belirlediğin aralıklarla bulup oturum açtığın hesaplara ekleyen Chrome ve Firefox uzantısı. | trend Short t2026-12-14-7 · [video](https://www.youtube.com/shorts/Uj_VFng3QqA) |
 | [stablyai/orca](https://github.com/stablyai/orca) | [kurulum](repolar/stablyai--orca.md) | Kendi Claude Code, Codex ya da başka CLI agent'ınla çalışan bot'ları masaüstü, telefon ve uzak makinelerden tek yerden yöneten açık kaynak agent IDE'si. | [2026-W49 bölümü](bolumler/2026-W49.md) |
+| [storytold/pdfcraft](https://github.com/storytold/pdfcraft) | [kurulum](repolar/storytold--pdfcraft.md) | Rust ile sıfırdan yazılmış, hesap ve bulut gerektirmeyen açık kaynak PDF okuyucu ve düzenleyici. | trend Short t2026-12-15-1 · henüz yüklenmedi |
 | [sudiptacmd/homedroid](https://github.com/sudiptacmd/homedroid) | [kurulum](repolar/sudiptacmd--homedroid.md) | Eski bir Android telefonu root ya da Termux gerekmeden SSH, web barındırma, Jellyfin, Immich, Home Assistant ve web paneli olan bir ev sunucusuna çeviren uygulama. | trend Short t2026-12-07-3 · [video](https://www.youtube.com/shorts/gZ9a0IJEkAE) |
 | [sveltejs/svelte](https://github.com/sveltejs/svelte) | [kurulum](repolar/sveltejs--svelte.md) | Declarative component'leri DOM'u yalnızca gereken yerde güncelleyen JavaScript'e çeviren web arayüzü compiler'ı. | trend Short t2026-11-30-2 · [video](https://www.youtube.com/shorts/pIMa0-ZJhOU) |
 | [SWE-agent/mini-swe-agent](https://github.com/SWE-agent/mini-swe-agent) | [kurulum](repolar/swe-agent--mini-swe-agent.md) | SWE-bench ekibinin yaklaşık 100 satırlık, yalnız bash kullanan coding agent'ı; komut satırından GitHub issue'su çözer ya da kod görevlerinde yardım eder. | [2026-W49-3 bölümü](bolumler/2026-W49-3.md) |
 | [syncthing/syncthing](https://github.com/syncthing/syncthing) | [kurulum](repolar/syncthing--syncthing.md) | Dosyaları iki ya da daha çok bilgisayar arasında bulut olmadan, sürekli ve şifreli eşitleyen açık kaynak program. | [2026-W50 bölümü](bolumler/2026-W50.md) |
 | [t8y2/dbx](https://github.com/t8y2/dbx) | [kurulum](repolar/t8y2--dbx.md) | MySQL, PostgreSQL, Redis, MongoDB dahil 100'den fazla veritabanını tek 25 MB'lık uygulamadan yöneten, AI asistanlı ve MCP sunuculu açık kaynak veritabanı istemcisi. | [2026-W48-3 bölümü](bolumler/2026-W48-3.md) |
 | [tailscale/tailcat](https://github.com/tailscale/tailcat) | [kurulum](repolar/tailscale--tailcat.md) | İki makine arasında netcat gibi uçtan uca şifreli tünel kuran, Tailscale hesabı ve root yetkisi istemeyen komut satırı aracı ve Go kütüphanesi. | [2026-W49 bölümü](bolumler/2026-W49.md) |
-| [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | [kurulum](repolar/tashfeenahmed--freellmapi.md) | Onlarca sağlayıcının ücretsiz LLM kotalarını tek bir OpenAI uyumlu /v1 endpoint arkasında toplayan, sınıra takılan sağlayıcıdan sıradakine geçen kişisel deneme aracı. | trend Short t2026-12-14-8 · henüz yüklenmedi |
+| [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | [kurulum](repolar/tashfeenahmed--freellmapi.md) | Onlarca sağlayıcının ücretsiz LLM kotalarını tek bir OpenAI uyumlu /v1 endpoint arkasında toplayan, sınıra takılan sağlayıcıdan sıradakine geçen kişisel deneme aracı. | trend Short t2026-12-14-8 · [video](https://www.youtube.com/shorts/K18oq8HMCdE) |
 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | [kurulum](repolar/thedotmack--claude-mem.md) | Coding agent'ın oturumlar arasında unuttuğu bağlamı kaydedip sıkıştıran ve sonraki oturuma geri veren kalıcı hafıza eklentisi. | [2026-W45 bölümü](bolumler/2026-W45.md) |
 | [thesysdev/openui](https://github.com/thesysdev/openui) | [kurulum](repolar/thesysdev--openui.md) | Model çıktısını akış hâlinde React, Vue, Svelte ve Angular arayüz bileşenlerine çeviren açık generative UI framework'ü ve dili. | trend Short t2026-12-06-6 · [video](https://www.youtube.com/shorts/HrkmNzOBNwE) |
 | [THU-MAIC/OpenMAIC](https://github.com/THU-MAIC/OpenMAIC) | [kurulum](repolar/thu-maic--openmaic.md) | Bir konuyu ya da belgeyi yapay zekâ öğretmenli, interaktif bir derse çeviren açık kaynak platform. | trend Short t2026-12-11-6 · [video](https://www.youtube.com/shorts/CpN6wN-0Z-o) |
@@ -1229,7 +1328,7 @@
 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | [kurulum](repolar/tt-a1i--archify.md) | Bir fikri, planı ya da kod tabanını Claude Code, Codex, Cursor gibi agent'larla etkileşimli HTML diyagrama ya da tek sayfalık cevaba çeviren açık kaynak agent skill. | trend Short t2026-12-08-4 · [video](https://www.youtube.com/shorts/7iS9qZUQSho) |
 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | [kurulum](repolar/unslothai--unsloth.md) | LLM'leri ve diffusion modellerini yerelde çalıştırıp fine-tune etmek için masaüstü uygulaması, web arayüzü ve Python kütüphanesi. | trend Short t2026-12-06-9 · [video](https://www.youtube.com/shorts/J4QEPXZREZI) |
 | [usesend/useSend](https://github.com/usesend/useSend) | [kurulum](repolar/usesend--usesend.md) | E-postaları Amazon SES üzerinden gönderen; panel, REST API ve SMTP desteği sunan açık kaynak e-posta gönderim altyapısı. | ["Boşuna para ödeme" derlemesi y2026-W50](bolumler/yerine-y2026-W50.md) |
-| [VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex) | [kurulum](repolar/vectifyai--pageindex.md) | Vektör veritabanı ve parçalama kullanmadan belgeden içindekiler benzeri bir ağaç çıkarıp LLM'e soruyu cevaplayan sayfaları buldurtan, akıl yürütmeye dayalı RAG kütüphanesi. | trend Short t2026-12-14-10 · henüz yüklenmedi |
+| [VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex) | [kurulum](repolar/vectifyai--pageindex.md) | Vektör veritabanı ve parçalama kullanmadan belgeden içindekiler benzeri bir ağaç çıkarıp LLM'e soruyu cevaplayan sayfaları buldurtan, akıl yürütmeye dayalı RAG kütüphanesi. | trend Short t2026-12-14-10 · [video](https://www.youtube.com/shorts/YrwOyRPHJ_0) |
 | [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | [kurulum](repolar/vercel-labs--agent-browser.md) | AI agent'lara sayfaları açıp erişilebilirlik ağacı olarak okuyan ve öğelere tıklayan, komut komut sürülen bir tarayıcı veren Rust CLI. | [2026-W46 bölümü](bolumler/2026-W46.md) |
 | [vercel-labs/agent-desktop](https://github.com/vercel-labs/agent-desktop) | [kurulum](repolar/vercel-labs--agent-desktop.md) | AI agent'ların masaüstü uygulamalarını ekran görüntüsü yerine işletim sisteminin erişilebilirlik ağacından okuyup kullanmasını sağlayan computer use CLI'ı. | [2026-W46 bölümü](bolumler/2026-W46.md) |
 | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | [kurulum](repolar/voltagent--awesome-design-md.md) | Popüler sitelerin tasarım dilinden çıkarılmış hazır DESIGN.md dosyaları; projeye koyup AI coding agent'a tutarlı arayüz ürettirmek için. | trend Short t2026-12-06-5 · [video](https://www.youtube.com/shorts/lQSScGrBiCA) |
@@ -1239,7 +1338,7 @@
 | [weave-os/router](https://github.com/weave-os/router) | [kurulum](repolar/weave-os--router.md) | Anthropic, OpenAI ve Gemini API isteklerinin her biri için modeli kendisi seçen, hazır hizmet olarak ya da kendi sunucunda çalışan model router proxy'si. | trend Short t2026-12-13-7 · [video](https://www.youtube.com/shorts/juS-jQ0-3Dc) |
 | [WhiteTowerAI/ohmygame](https://github.com/WhiteTowerAI/ohmygame) | [kurulum](repolar/whitetowerai--ohmygame.md) | Anlattığın oyunu bir agent'a tasarlatıp görsellerini, kodunu ve testini tek tuvalde yaptıran, sonunda bağlantıyla yayınlayan açık kaynak oyun stüdyosu. | [2026-W49 bölümü](bolumler/2026-W49.md) |
 | [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | [kurulum](repolar/wrong-nebula--forma.md) | AI agent'lar için Rust ile yazılmış, headless Blender yerine geçen küçük bir 3B modelleme motoru; CLI, WASM ve MCP server olarak çalışır. | trend Short t2026-12-06-1 · [video](https://www.youtube.com/shorts/QR2JzbMR9Ng) |
-| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | [kurulum](repolar/wrong-nebula--sculta.md) | AI agent'ların headless Blender yerine kullanabileceği, CLI, WASM ve MCP sunucusu olarak çalışan küçük, saf Rust 3D modelleme motoru. | trend Short t2026-12-14-4 · henüz yüklenmedi |
+| [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | [kurulum](repolar/wrong-nebula--sculta.md) | AI agent'ların headless Blender yerine kullanabileceği, CLI, WASM ve MCP sunucusu olarak çalışan küçük, saf Rust 3D modelleme motoru. | trend Short t2026-12-14-4 · [video](https://www.youtube.com/shorts/OyufYyBHBkQ) |
 | [wshobson/agents](https://github.com/wshobson/agents) | [kurulum](repolar/wshobson--agents.md) | Claude Code, Codex CLI, Cursor ve başka coding agent'lar için tek kaynaktan üretilen 93 plugin, yüzlerce agent, skill ve komut koleksiyonu. | [2026-W49-3 bölümü](bolumler/2026-W49-3.md) |
 | [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) | [kurulum](repolar/xiaoyouchr--ghost-downloader-3.md) | HTTP, torrent, FTP, M3U8, YouTube ve Bilibili indirmelerini tek uygulamada toplayan, Windows, macOS, Linux ve Android'de çalışan açık kaynak indirme yöneticisi. | [2026-W48-2 bölümü](bolumler/2026-W48-2.md) |
 | [yannicschuller/flowplan](https://github.com/yannicschuller/flowplan) | [kurulum](repolar/yannicschuller--flowplan.md) | Doküman, veritabanı, whiteboard ve günlüğü tek sayfa ağacında toplayan, kendi sunucunda tek container ile çalışan açık kaynak ekip çalışma alanı. | trend Short t2026-11-24-1 · [video](https://www.youtube.com/shorts/dRrNLuDq7yQ) |
