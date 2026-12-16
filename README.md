@@ -11,6 +11,23 @@
 
 ## Bölüme göre
 
+### 2026-W51-2 — 14–16 Aralık 2026 (Çarşamba bölümü) · yakında — 16 Ara 12:30 · [bölüm sayfası](bolumler/2026-W51-2.md)
+
+*GitHub'dan İlginç ve İşe Yarar 10 Repo \| 14–16 Aralık 2026*
+
+| # | Repo | Belge | Özet |
+|---|---|---|---|
+| 1 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | [kurulum](repolar/danieldaeschle--rusty-teams.md) | Microsoft Teams sohbetlerini Rust ile yazılmış hızlı, yerel bir masaüstü uygulamasında açan, resmî olmayan açık kaynak Teams istemcisi. |
+| 2 | [Genymobile/scrcpy](https://github.com/Genymobile/scrcpy) | [kurulum](repolar/genymobile--scrcpy.md) | Android telefonun ekranını ve sesini USB ya da ağ üzerinden bilgisayara yansıtıp telefonu bilgisayarın klavyesi ve faresiyle kullandıran açık kaynak uygulama. |
+| 3 | [shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos) | [kurulum](repolar/shiyu-coder--kronos.md) | Borsa mum grafiklerini (K-line) bir dil gibi öğrenen, 45'ten fazla borsanın verisiyle eğitilmiş açık kaynak finans temel modeli ve tahmin araçları. |
+| 4 | [openai/openai-cookbook](https://github.com/openai/openai-cookbook) | [kurulum](repolar/openai--openai-cookbook.md) | OpenAI API ile sık yapılan işler için örnek kodlar ve rehberler; çoğu Python ile yazılmış Jupyter defterleri. |
+| 5 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | [kurulum](repolar/mervinpraison--praisonai.md) | Yapay zekâ agent takımlarını Python ile kurup Telegram, Discord, Slack ya da WhatsApp'ta, zamanlı ve harcama sınırlı ya da tamamen çevrimdışı çalıştıran açık kaynak framework. |
+| 6 | [openai/codex](https://github.com/openai/codex) | [kurulum](repolar/openai--codex.md) | OpenAI'ın terminalde, kendi bilgisayarında çalışan açık kaynak coding agent'ı Codex CLI. |
+| 7 | [AgnesAI-Labs/agnes-harness](https://github.com/AgnesAI-Labs/agnes-harness) | [kurulum](repolar/agnesai-labs--agnes-harness.md) | Şirket içi agent kurulumlarında her müşteriye özel işi plugin'lere koyan, komutları onaya bağlayıp her adımı kaydeden açık kaynak agent harness'ı (geliştirici önizlemesi). |
+| 8 | [cjpais/Handy](https://github.com/cjpais/Handy) | [kurulum](repolar/cjpais--handy.md) | Kısayola basıp konuştuğunu internete göndermeden yazıya çeviren ve istediğin metin kutusuna yapıştıran açık kaynak masaüstü dikte uygulaması. |
+| 9 | [beenuar/AiSOC](https://github.com/beenuar/AiSOC) | [kurulum](repolar/beenuar--aisoc.md) | Güvenlik kayıtlarını toplayıp tehditleri yakalayan, her olayı kaydı tutulan bir yapay zekâ agent'ıyla inceleyen ve insan onayına yanıt öneren, kendi sunucunda kurulan açık kaynak güvenlik operasyon merkezi. |
+| 10 | [motiondivision/motion](https://github.com/motiondivision/motion) | [kurulum](repolar/motiondivision--motion.md) | React, JavaScript ve Vue için hareket, jest, yay ve sayfa kaydırma animasyonları sunan açık kaynak animasyon kütüphanesi (eski adıyla Framer Motion). |
+
 ### Trend Short t2026-12-15-2 — chapar-rest/chapar · [video](https://www.youtube.com/shorts/AyT7-GxeZuo) · [kurulum](repolar/chapar-rest--chapar.md)
 
 *Postman'e boşuna para ödeme: chapar*
