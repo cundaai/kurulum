@@ -104,4 +104,4 @@ README adım adım bir ilk yedek örneği vermiyor; 3. adım README'nin özellik
 
 ---
 
-*Bu belge, [Haftanın Popüler Repoları](https://www.youtube.com/@haftaninpopulerrepolari) kanalındaki trend Short t2026-12-19-7 videosu için hazırlandı (yakında — 19 Ara 15:15). Metin lisansı [CC BY 4.0](../LICENSE) (Cunda AI); README'den alınan komut parçaları kendi repolarının lisansına tabidir.*
+*Bu belge, [Haftanın Popüler Repoları](https://www.youtube.com/@haftaninpopulerrepolari) kanalındaki trend Short t2026-12-19-7 videosu için hazırlandı: https://www.youtube.com/shorts/Fmj1sKvMbfI. Metin lisansı [CC BY 4.0](../LICENSE) (Cunda AI); README'den alınan komut parçaları kendi repolarının lisansına tabidir.*
