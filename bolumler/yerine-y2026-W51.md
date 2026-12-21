@@ -1,6 +1,6 @@
 # Boşuna para ödeme y2026-W51 — Figma, Loom, Granola, Wispr Flow yerine açık kaynak seçenekler
 
-[Haftanın Popüler Repoları](https://www.youtube.com/@haftaninpopulerrepolari) kanalı · video: yakında — 20 Ara 12:30 · *Figma'ya, Loom'a boşuna para ödeme: 4 açık kaynak alternatif*
+[Haftanın Popüler Repoları](https://www.youtube.com/@haftaninpopulerrepolari) kanalı · video: [video](https://www.youtube.com/watch?v=31J2iOBSddw) · *Figma'ya, Loom'a boşuna para ödeme: 4 açık kaynak alternatif*
 
 | # | Repo | Belge | Özet |
 |---|---|---|---|

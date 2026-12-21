@@ -58,4 +58,4 @@ Terminalden çalışmak istersen README Grida CLI'ı anıyor: terminalden, scrip
 
 ---
 
-*Bu belge, [Haftanın Popüler Repoları](https://www.youtube.com/@haftaninpopulerrepolari) kanalındaki ["Boşuna para ödeme" derlemesi y2026-W51](../bolumler/yerine-y2026-W51.md) videosu için hazırlandı (yakında — 20 Ara 12:30). Metin lisansı [CC BY 4.0](../LICENSE) (Cunda AI); README'den alınan komut parçaları kendi repolarının lisansına tabidir.*
+*Bu belge, [Haftanın Popüler Repoları](https://www.youtube.com/@haftaninpopulerrepolari) kanalındaki ["Boşuna para ödeme" derlemesi y2026-W51](../bolumler/yerine-y2026-W51.md) videosu için hazırlandı: https://www.youtube.com/watch?v=31J2iOBSddw. Metin lisansı [CC BY 4.0](../LICENSE) (Cunda AI); README'den alınan komut parçaları kendi repolarının lisansına tabidir.*
