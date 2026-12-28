@@ -1,6 +1,6 @@
 # Boşuna para ödeme y2026-W52 — Notion, Jira, Figma, Devin yerine açık kaynak seçenekler
 
-[Haftanın Popüler Repoları](https://www.youtube.com/@haftaninpopulerrepolari) kanalı · video: yakında — 27 Ara 12:30 · *Notion'a, Jira'ya boşuna para ödeme: 4 açık kaynak alternatif*
+[Haftanın Popüler Repoları](https://www.youtube.com/@haftaninpopulerrepolari) kanalı · video: [video](https://www.youtube.com/watch?v=gIw7A1DY49U) · *Notion'a, Jira'ya boşuna para ödeme: 4 açık kaynak alternatif*
 
 | # | Repo | Belge | Özet |
 |---|---|---|---|
